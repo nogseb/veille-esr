@@ -2832,6 +2832,390 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-11-30-s49",
+      "title": "Coût des études et voies d’accès — sélection S49 consolidée",
+      "date": "2026-11-30",
+      "dateLabel": "30 novembre 2026",
+      "period": "23 – 29 novembre 2026",
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-11-29",
+      "status": "S49 · Édition publiée",
+      "heroMeta": "S49 · Fenêtre 23 – 29 novembre 2026",
+      "readingMinutes": 7,
+      "intro": "Le coût et l’accès dominent la semaine. Le Sénat vote, en première lecture, la fin de la réduction d’impôt pour frais de scolarité et le plafonnement de l’exonération des apprentis. L’accès au master universitaire se tend selon le bilan de Mon Master. GEM réserve dès 2027 la première année de son Programme Grande École aux préparationnaires, quand SKEMA publie un guide pour les titulaires de BTS ou de BUT. HEC Paris revoit ses oraux pour observer le raisonnement. Aucun signal ne mesure encore d’effet sur les candidatures.",
+      "tbsStake": "Trois lectures utiles pour TBS Education : préparer, sans la publier, une réponse aux familles sur le coût des études si les votes du Sénat sont confirmés ; vérifier ce que trouvent les titulaires de BTS ou de BUT qui cherchent une entrée en école ; suivre la manière dont les écoles revoient leurs voies et leurs épreuves d’admission.",
+      "featuredSignal": "s49-senat-frais-scolarite-apprentis",
+      "featuredTitle": "Le Sénat vote la fin de la réduction d’impôt pour frais de scolarité et plafonne l’exonération des apprentis.",
+      "featuredFact": "183 €",
+      "featuredLabel": "MARCHÉ ET ENVIRONNEMENT ESR · séance du Sénat du 23 novembre 2026",
+      "featuredNote": "Réduction d’impôt annuelle par étudiant à charge que le Sénat a voté de supprimer en première lecture ; l’exonération des apprentis serait ramenée à environ 5 469 € par an. Vote sur l’ensemble le 9 décembre, puis commission mixte paritaire.",
+      "notice": "Sélection consolidée de huit signaux à partir de deux collectes indépendantes, chaque signal ayant été revérifié : sept publications de la fenêtre et un rattrapage de la semaine précédente (GEM), présenté comme contexte. Trois des neuf signaux de ChatGPT sont retenus ; plusieurs pages n’ont pas pu être rouvertes et les signaux correspondants sont écartés. Une inspiration hors ESR est retenue pour sa mécanique, jamais comme preuve de résultat pour TBS Education.",
+      "classification": {
+        "week": [
+          "s49-senat-frais-scolarite-apprentis",
+          "s49-skema-guide-bts-but",
+          "s49-mon-master-2026-bilan",
+          "s49-hec-oraux-2027",
+          "s49-em-normandie-fauchon-bachelor",
+          "s49-neoma-ferrero-seance",
+          "s49-fastelier-fausse-startup"
+        ],
+        "observation": [],
+        "context": [
+          "s49-gem-l3-reservee-prepas"
+        ]
+      },
+      "actions": [
+        {
+          "title": "Compléter la réponse aux familles sur le coût des études",
+          "owner": "Admissions / financement des études / marketing digital — proposés",
+          "horizon": "Avant la commission mixte paritaire sur le budget 2027 (mi-décembre)",
+          "result": "Une réponse prête mais non publiée, qui ajoute à la note proposée en S48 la fin de la réduction d’impôt pour frais de scolarité, et la liste des pages à mettre à jour si les mesures sont adoptées.",
+          "signal": "s49-senat-frais-scolarite-apprentis"
+        },
+        {
+          "title": "Vérifier la page d’entrée après un BTS ou un BUT",
+          "owner": "Admissions / marketing digital (SEO) — proposés",
+          "horizon": "J+14",
+          "result": "Un relevé de ce que trouve un titulaire de BTS ou de BUT sur les pages de TBS Education (voies, niveau d’entrée, épreuves, calendrier, coût), comparé aux pages de SKEMA et à l’annonce de GEM, avec trois corrections au plus.",
+          "signal": "s49-skema-guide-bts-but"
+        },
+        {
+          "title": "Vérifier ce que trouve un étudiant de licence qui compare master universitaire et école",
+          "owner": "Marketing de l’offre / marketing digital — proposés",
+          "horizon": "Premier trimestre 2027",
+          "result": "Une grille appliquée à deux pages MSc ou d’entrée en M1 : conditions, coût, financement, calendrier, comparaison avec un master universitaire, sans exploiter les chiffres de Mon Master comme estimation de marché.",
+          "signal": "s49-mon-master-2026-bilan"
+        }
+      ],
+      "coverage": {
+        "offre": "Trois signaux : GEM réserve sa L3 aux préparationnaires (rattrapage), HEC Paris revoit ses oraux, EM Normandie et l’École FAUCHON lancent un bachelor spécialisé. Axe secondaire du Sénat, de Mon Master et de SKEMA.",
+        "marque": "Aucun signal principal ; axe secondaire du bachelor d’EM Normandie, de la séance NEOMA–Ferrero et de Fastelier. Le plan de marque du réseau Polytech, proposé par ChatGPT, n’a pas pu être revérifié.",
+        "acquisition": "Un signal : le guide de SKEMA pour les titulaires de BTS ou de BUT. Axe secondaire de l’annonce de GEM.",
+        "international": "Aucun signal principal ; axe secondaire de GEM (parcours à Dubaï et à Londres en 2028). Aucun mouvement daté de la fenêtre n’a été établi sur Barcelone ou Casablanca ; ce n’est pas une preuve d’absence d’actualité.",
+        "marche": "Deux signaux : le vote du Sénat sur la fiscalité des familles et des apprentis, et le bilan de Mon Master 2026.",
+        "reputation": "Aucun signal principal ; aucun classement ni aucune accréditation datés de la fenêtre n’ont été établis. Le classement du Financial Times des business schools européennes est attendu début décembre.",
+        "recherche": "Un signal : la séance du jeu NEOMA–Ferrero, suivi de S44.",
+        "horschamp": "Une inspiration : la fausse startup Fastelier de Max Havelaar France. Aucune performance externe n’est transposée."
+      },
+      "perspectives": [
+        {
+          "id": "panorama",
+          "name": "Le panorama analytique",
+          "question": "Que retenir de cette édition ?",
+          "text": "Le coût et l’accès dominent la semaine. Le Sénat vote, en première lecture, la fin de la réduction d’impôt pour frais de scolarité et le plafonnement de l’exonération des apprentis. L’accès au master universitaire se tend selon le bilan de Mon Master. GEM réserve dès 2027 la première année de son Programme Grande École aux préparationnaires, quand SKEMA publie un guide pour les titulaires de BTS ou de BUT. HEC Paris revoit ses oraux pour observer le raisonnement. Aucun signal ne mesure encore d’effet sur les candidatures.",
+          "signals": [
+            "s49-senat-frais-scolarite-apprentis",
+            "s49-gem-l3-reservee-prepas",
+            "s49-skema-guide-bts-but",
+            "s49-mon-master-2026-bilan",
+            "s49-hec-oraux-2027"
+          ]
+        },
+        {
+          "id": "fil-rouge",
+          "name": "Le fil rouge",
+          "question": "Qu’est-ce qui relie les sujets ?",
+          "text": "Le coût et l’accès relient la sélection. Côté familles, le Sénat supprime la réduction d’impôt pour frais de scolarité et plafonne l’exonération des apprentis. Côté accès, Mon Master se tend et GEM ferme son entrée en L3 aux titulaires de BTS ou de BUT, quand SKEMA publie un guide pour ce même public. Côté sélection, HEC Paris revoit ses oraux. Les écoles affichent aussi plus tôt leurs prix et leurs places (SKEMA, EM Normandie).",
+          "signals": [
+            "s49-senat-frais-scolarite-apprentis",
+            "s49-gem-l3-reservee-prepas",
+            "s49-skema-guide-bts-but",
+            "s49-mon-master-2026-bilan",
+            "s49-hec-oraux-2027",
+            "s49-em-normandie-fauchon-bachelor"
+          ]
+        },
+        {
+          "id": "tensions",
+          "name": "Les tensions du secteur",
+          "question": "Quelles dynamiques faut-il lire ensemble ?",
+          "text": "Les écoles resserrent leurs voies d’entrée pour la qualité du recrutement (GEM, HEC Paris), au moment où le coût des études pour les familles augmenterait si les votes du Sénat étaient confirmés et où l’accès au master universitaire se tend. Ces mouvements ne sont pas liés de cause à effet ; ils pèsent sur les mêmes candidats et les mêmes familles.",
+          "signals": [
+            "s49-senat-frais-scolarite-apprentis",
+            "s49-gem-l3-reservee-prepas",
+            "s49-mon-master-2026-bilan",
+            "s49-hec-oraux-2027"
+          ]
+        },
+        {
+          "id": "concurrence",
+          "name": "La lecture concurrentielle",
+          "question": "Sur quels terrains les écoles cherchent-elles à se distinguer ?",
+          "text": "Trois terrains apparaissent. Le public des bac+2 et bac+3, que GEM écarte de sa L3 et que SKEMA cible par un guide. La spécialisation adossée à une marque partenaire, chez EM Normandie avec l’École FAUCHON. La preuve pédagogique montrée en situation réelle, chez NEOMA avec Ferrero. Ce sont des positionnements affichés, pas des résultats.",
+          "signals": [
+            "s49-gem-l3-reservee-prepas",
+            "s49-skema-guide-bts-but",
+            "s49-em-normandie-fauchon-bachelor",
+            "s49-neoma-ferrero-seance"
+          ]
+        }
+      ],
+      "traceability": {
+        "method": "Édition consolidée à partir de deux collectes indépendantes : les neuf signaux de ChatGPT ont été rouverts quand leurs pages étaient accessibles ; trois sont retenus, six sont écartés (doublon, page non rouverte ou intérêt limité). Cinq signaux de Claude les complètent, dont un rattrapage de la fenêtre S48 présenté en contexte. Un relais sans fait nouveau ne remplace pas la date de la source primaire.",
+        "deduplication": "Relecture des éditions publiées S44 à S48. L’investissement web de KEDGE (HEADway, 23 novembre) figure déjà dans le signal KEDGE de S48 et n’est pas repris. Le portail de candidature de MBS (S46) et le MSc de GEM avec l’UESTC (S44) ne sont pas repris. Le signal du Sénat prolonge S48-02 et celui de NEOMA prolonge S44, avec leurs seuls éléments nouveaux.",
+        "keyLimit": "Aucune carte ne démontre une variation des candidatures, de la conversion ou de l’insertion de TBS Education. Les votes du Sénat sont de première lecture et peuvent être modifiés."
+      },
+      "excludedSignals": [
+        {
+          "title": "KEDGE, investissements web et IA (ChatGPT S49-01)",
+          "reason": "Déjà intégré au signal KEDGE de S48, publié : l’article HEADway du 23 novembre n’apporte pas de fait nouveau."
+        },
+        {
+          "title": "Réussite en BUT, note du SIES (ChatGPT S49-03)",
+          "reason": "Page du SIES inaccessible depuis cette session : chiffres non revérifiés."
+        },
+        {
+          "title": "Plan du réseau Polytech (ChatGPT S49-04)",
+          "reason": "Présentation du 18 novembre, avant la fenêtre ; articles non rouverts depuis cette session ; réseau d’écoles d’ingénieurs hors concurrence directe."
+        },
+        {
+          "title": "SKEMA à Barcelone, ICN sur l’IA et la publicité, EFMD et IFG (ChatGPT S49-06 à S49-08)",
+          "reason": "Compte rendu de voyage d’études sans changement concurrentiel ; compte rendu d’ICN non rouvert (titre et date seuls confirmés) ; retour d’atelier méthodologique non rouvert."
+        },
+        {
+          "title": "Lettre du Premier ministre aux présidents d’université et projet de loi sur le supérieur privé",
+          "reason": "Lettre du 10 novembre relayée le 12, hors fenêtre ; l’examen du projet de loi à l’Assemblée la semaine du 14 décembre passe en « À suivre »."
+        }
+      ],
+      "signals": [
+        {
+          "id": "s49-senat-frais-scolarite-apprentis",
+          "axis": "marche",
+          "actor": "Sénat",
+          "label": "Surveiller",
+          "status": "Adopté en première lecture au Sénat",
+          "timing": "week",
+          "publicationDate": "2026-11-23",
+          "dateLabel": "Séance du 23 novembre 2026 · articles du 24 novembre · vote sur l’ensemble prévu le 9 décembre",
+          "title": "Budget 2027 : le Sénat vote la fin de la réduction d’impôt pour frais de scolarité et plafonne l’exonération des apprentis",
+          "fact": "Le 23 novembre 2026, le Sénat adopte en première lecture l’amendement I-5 de sa commission des finances au projet de loi de finances 2027, le Gouvernement s’en remettant à sa sagesse. Le texte abroge la réduction d’impôt pour frais de scolarité, soit 183 € par an et par étudiant, et aligne l’exonération des salaires d’apprentis sur celle des étudiants salariés, environ 5 469 € par an.",
+          "verdict": "La mesure signalée en S48 franchit la séance, et s’y ajoute la fin d’un avantage fiscal connu des familles d’étudiants. Les deux mesures touchent le budget des ménages plutôt que celui des écoles. Rien n’est acquis : le Sénat vote sur l’ensemble du budget le 9 décembre, puis une commission mixte paritaire doit trouver un texte commun.",
+          "implication": "Pour TBS Education, compléter la réponse aux familles préparée en S48 (alternance, fiscalité) par la réduction pour frais de scolarité, sans rien publier avant la loi de finances définitive. Repérer dès maintenant les pages sur le financement des études qui citeraient ces avantages.",
+          "limits": "Vote de première lecture ; l’Assemblée nationale avait rejeté le budget le 4 novembre. Le plafond renvoie au 36° de l’article 81 du code général des impôts ; 5 469 € est l’équivalent cité dans l’objet de l’amendement. Date d’application non précisée. Le compte rendu de séance a été lu en partie.",
+          "sources": [
+            {
+              "name": "Amendement n° I-5, article additionnel après l’article 2 (projet de loi de finances pour 2027)",
+              "publisher": "Sénat",
+              "date": "Séance du 23 novembre 2026",
+              "url": "https://www.senat.fr/enseance/2026-2027/155/Amdt_I-5.html",
+              "type": "Source primaire"
+            },
+            {
+              "name": "Compte rendu analytique officiel de la séance du 23 novembre 2026",
+              "publisher": "Sénat",
+              "date": "23 novembre 2026",
+              "url": "https://www.senat.fr/cra/s20261123/s20261123_mono.html",
+              "type": "Source primaire"
+            },
+            {
+              "name": "Budget 2027 : le Sénat vote la suppression de la réduction d’impôt pour frais de scolarité",
+              "publisher": "Le Café pédagogique",
+              "date": "24 novembre 2026",
+              "url": "https://www.cafepedagogique.net/2026/11/24/budget-2027-le-senat-vote-la-suppression-de-la-reduction-dimpot-pour-frais-de-scolarite/",
+              "type": "Article de presse spécialisée"
+            },
+            {
+              "name": "Le Sénat sabre les avantages fiscaux des alternants et des parents solos",
+              "publisher": "75secondes",
+              "date": "24 novembre 2026",
+              "url": "https://www.75secondes.fr/actualites/le-senat-sabre-les-avantages-fiscaux-des-alternants-et-des-parents-solos",
+              "type": "Article de presse"
+            }
+          ]
+        },
+        {
+          "id": "s49-gem-l3-reservee-prepas",
+          "axis": "offre",
+          "actor": "Grenoble École de Management (GEM)",
+          "label": "Comparer",
+          "status": "Annoncé pour la rentrée 2027",
+          "timing": "context",
+          "publicationDate": "2026-11-20",
+          "dateLabel": "Conférence de presse du 20 novembre 2026 · relais du 20, du 21 et du 23 novembre · effet à la rentrée 2027",
+          "title": "GEM supprime l’admission sur titre en L3 et réserve la première année de son PGE aux préparationnaires",
+          "fact": "Le 20 novembre 2026, GEM présente les évolutions de son Programme Grande École pour la rentrée 2027 : l’admission sur titre en L3 (AST1) est supprimée et la première année réservée aux préparationnaires, l’entrée en M1 (AST2) étant maintenue. S’y ajoutent un cours obligatoire « IA et Management » de 30 heures, un Data Lab de 40 places et des parcours à Dubaï et Londres dès janvier 2028.",
+          "verdict": "GEM répond à l’affaiblissement du lien entre prépas et écoles relevé en S46 (places vacantes au SIGEM) en faisant de la prépa la seule entrée en L3. Pour les titulaires de BTS ou de BUT, l’entrée directe en première année de GEM disparaît en 2027, selon L’Express Éducation. Une partie de ce public devra chercher ailleurs une entrée après un bac+2.",
+          "implication": "Pour TBS Education, vérifier comment ses pages présentent l’entrée après un bac+2 ou un bac+3, et suivre si d’autres écoles suppriment l’AST1. Un report de candidats vers d’autres écoles n’est pas démontré à ce stade.",
+          "limits": "Annonce du 20 novembre, dans la fenêtre S48 : rattrapage présenté en contexte. Nombre de places en L3 pour 2027 non communiqué. Le MSc avec l’UESTC à Chengdu, déjà traité en S44, n’est pas repris.",
+          "sources": [
+            {
+              "name": "IA, Dubaï, Londres, place des prépas et géopolitique : les annonces de GEM pour 2027",
+              "publisher": "Planète Grandes Écoles",
+              "date": "20 novembre 2026",
+              "url": "https://www.planetegrandesecoles.com/gem-programme-grande-ecole-nouveautes",
+              "type": "Article de presse spécialisée"
+            },
+            {
+              "name": "Nouveaux parcours sélectifs, international : GEM fait évoluer son Programme Grande École",
+              "publisher": "Business Cool",
+              "date": "21 novembre 2026, mis à jour le 23 novembre",
+              "url": "https://business-cool.com/actualites/actu-ecoles/gem-fait-evoluer-son-programme-grande-ecole-en-2027/",
+              "type": "Article de presse spécialisée"
+            },
+            {
+              "name": "GEM réserve la première année de son PGE aux préparationnaires et envoie ses étudiants à Dubaï dès la L3",
+              "publisher": "L’Express Éducation",
+              "date": "23 novembre 2026",
+              "url": "https://lexpress-education.com/actualites/gem-reserve-premiere-annee-pge-preparationnaires/",
+              "type": "Article de presse spécialisée"
+            }
+          ]
+        },
+        {
+          "id": "s49-skema-guide-bts-but",
+          "axis": "acquisition",
+          "actor": "SKEMA Business School",
+          "label": "Comparer",
+          "status": "Contenu de marque publié : aucune donnée d’audience",
+          "timing": "week",
+          "publicationDate": "2026-11-26",
+          "dateLabel": "Publié le 26 novembre 2026",
+          "title": "SKEMA publie un guide pour les titulaires de BTS ou de BUT, prix compris",
+          "fact": "Le 26 novembre 2026, SKEMA publie un guide « École de commerce après un BTS ou un BUT : comment intégrer et réussir son parcours ? ». Il détaille les entrées de son Programme Grande École par admission sur titre en L3 (AST1) ou en M1 (AST2), les étapes de sélection et les frais indicatifs 2027-2028 : 58 500 € pour trois ans, 39 000 € pour deux ans.",
+          "verdict": "Le contenu part du diplôme du lecteur et donne tôt ce qui décide : voie, niveau d’entrée, épreuves, prix. Publié la même semaine que l’annonce de GEM, il montre deux choix opposés face au même public : l’un ferme la porte de la L3, l’autre la met en avant.",
+          "implication": "Pour TBS Education, vérifier qu’une page répond à la recherche « école de commerce après un BTS ou un BUT » avec les voies, les conditions, le calendrier et les coûts propres à TBS Education, validés par les admissions.",
+          "limits": "Contenu de marque à visée de référencement ; aucune donnée d’audience ni de candidatures. Les règles et les prix de SKEMA ne sont pas transposables à TBS Education.",
+          "sources": [
+            {
+              "name": "École de commerce après un BTS ou un BUT : comment intégrer et réussir son parcours ?",
+              "publisher": "SKEMA Business School",
+              "date": "26 novembre 2026",
+              "url": "https://www.skema.edu/fr/news/ecole-commerce-apres-bts",
+              "type": "Source primaire"
+            }
+          ]
+        },
+        {
+          "id": "s49-mon-master-2026-bilan",
+          "axis": "marche",
+          "actor": "Ministère de l’Enseignement supérieur (SIES)",
+          "label": "Surveiller",
+          "status": "Données publiques de la campagne 2026",
+          "timing": "week",
+          "publicationDate": "2026-11-24",
+          "dateLabel": "Chiffres publiés le 24 novembre 2026 · relais du 25 novembre",
+          "title": "Mon Master 2026 : 61 % des candidats reçoivent une proposition, contre 68 % en 2025",
+          "fact": "Le 24 novembre 2026, le ministère publie le bilan de Mon Master 2026 : 61 % des candidats ont reçu au moins une proposition, contre 68 % en 2025, et 49 % ont accepté une place. Hors masters de l’enseignement, la part passe de 62,4 % à 59,7 % pour 268 000 candidats, en hausse de 12 %. On compte 1,83 candidat par place, contre 1,66.",
+          "verdict": "L’accès au master universitaire se tend, mais moins qu’il n’y paraît une fois retirés les masters de l’enseignement, dont le périmètre a changé. Ces taux décrivent les candidats de la plateforme, pas le public des admissions sur titre des écoles.",
+          "implication": "Pour TBS Education, ne pas lire les candidats sans proposition comme un marché disponible. Vérifier plutôt que les pages MSc et d’entrée en M1 répondent à l’étudiant de licence qui compare master universitaire et école : conditions, coût, calendrier.",
+          "limits": "Chiffres lus dans le relais du CIDJ ; la note du SIES n’a pas pu être ouverte depuis cette session. Acceptation et inscription effective restent distinctes.",
+          "sources": [
+            {
+              "name": "Mon Master 2026 : 1 candidat sur 2 décroche une place",
+              "publisher": "CIDJ",
+              "date": "25 novembre 2026",
+              "url": "https://www.cidj.com/s-orienter/apres-le-bac/mon-master-2026-seul-un-candidat-sur-deux-decroche-une-place-en-master",
+              "type": "Média d’orientation"
+            }
+          ]
+        },
+        {
+          "id": "s49-hec-oraux-2027",
+          "axis": "offre",
+          "actor": "HEC Paris",
+          "label": "Explorer",
+          "status": "Annoncé pour la session 2027, puis 2028 et 2029",
+          "timing": "week",
+          "publicationDate": "2026-11-26",
+          "dateLabel": "Article du 26 novembre 2026 · oraux du 20 au 28 juin 2027",
+          "title": "HEC Paris revoit ses oraux d’admission pour observer le raisonnement en temps réel",
+          "fact": "Le 26 novembre 2026, Business Cool détaille la réforme des oraux d’admission d’HEC Paris : dès 2027, chaque candidat passe ses oraux en deux jours au lieu de trois, du 20 au 28 juin, avec un oral de mathématiques de 45 minutes sans préparation. En 2029, l’anglais devient un oral autonome, au même coefficient pour tous. L’école veut évaluer le raisonnement en direct.",
+          "verdict": "L’oral devient le lieu où l’on observe la démarche du candidat, à un moment où l’IA générative facilite la production d’écrits. Le passage à deux jours tient aussi compte des candidats qui enchaînent les oraux de plusieurs écoles.",
+          "implication": "Pour TBS Education, suivre si d’autres écoles de la banque d’épreuves revoient leurs oraux, et vérifier que les pages d’admission expliquent ce qu’évalue chaque épreuve et comment s’y préparer.",
+          "limits": "Article de presse spécialisée ; communiqué d’HEC Paris non consulté. Le lien avec l’IA générative est fait par l’article ; aucune règle spécifique sur l’IA pendant les oraux n’est décrite.",
+          "sources": [
+            {
+              "name": "Oraux d’HEC Paris en 2027 : pourquoi l’école revoit ses épreuves d’admission",
+              "publisher": "Business Cool",
+              "date": "26 novembre 2026",
+              "url": "https://business-cool.com/featured/oraux-hec-paris-2027-dates-nouvelles-epreuves/",
+              "type": "Article de presse spécialisée"
+            }
+          ]
+        },
+        {
+          "id": "s49-em-normandie-fauchon-bachelor",
+          "axis": "offre",
+          "actor": "EM Normandie / École FAUCHON",
+          "label": "Comparer",
+          "status": "Annoncé pour la rentrée 2027",
+          "timing": "week",
+          "publicationDate": "2026-11-25",
+          "dateLabel": "Article du 25 novembre 2026 · ouverture à la rentrée 2027",
+          "title": "EM Normandie adosse un bachelor à l’École FAUCHON, prix et places affichés",
+          "fact": "Le 25 novembre 2026, EM Normandie et l’École FAUCHON annoncent pour la rentrée 2027 une spécialisation Arts culinaires et Entrepreneuriat de leur Bachelor en Management : trois ans, 32 places, management au Havre et cuisine à Rouen par groupes de 16, troisième année possible en alternance. Le recrutement passe par Parcoursup ; la scolarité coûte 12 500 € par an.",
+          "verdict": "L’école adosse une spécialisation à une marque reconnue d’un autre secteur pour toucher un public de passionnés, avec un double diplôme et un parcours sur deux villes. Le prix et l’effectif sont affichés dès l’annonce.",
+          "implication": "Pour TBS Education, suivre les bachelors spécialisés adossés à une marque partenaire comme moyen de se distinguer sur Parcoursup, et vérifier que le prix et le nombre de places sont visibles sur les pages de bachelor.",
+          "limits": "Annonce relayée par la presse ; aucune donnée de candidatures. S’ajoutent en première année 500 € de tenue et 80 € de frais de dossier. Le bachelor confère le grade de licence selon l’article.",
+          "sources": [
+            {
+              "name": "L’EM Normandie et l’École FAUCHON lancent un bachelor en arts culinaires et entrepreneuriat",
+              "publisher": "Business Cool",
+              "date": "25 novembre 2026",
+              "url": "https://business-cool.com/featured/em-normandie-fauchon-bachelor-arts-culinaires/",
+              "type": "Article de presse spécialisée"
+            }
+          ]
+        },
+        {
+          "id": "s49-neoma-ferrero-seance",
+          "axis": "recherche",
+          "actor": "NEOMA Business School / Ferrero",
+          "label": "Explorer",
+          "status": "Dispositif déployé en cours",
+          "timing": "week",
+          "publicationDate": "2026-11-24",
+          "dateLabel": "Séance du 23 novembre 2026 · reportage du 24 novembre",
+          "title": "NEOMA ouvre à la presse une séance de son jeu de décarbonation conçu avec Ferrero",
+          "fact": "Le 24 novembre 2026, Business Cool publie le reportage d’une séance tenue la veille à Reims : des étudiants de M2 de NEOMA jouent, dans le cours « Supply Chain Alignment », au jeu conçu avec Ferrero pour réduire les émissions liées au Kinder Bueno. Le jeu s’appuie sur des données réelles de Ferrero et une application en réalité augmentée ; environ dix-huit mois ont séparé le partenariat du déploiement.",
+          "verdict": "Le cas annoncé en octobre (S44) est désormais montré en situation de cours, presse invitée. La preuve change de nature : on ne décrit plus un partenariat, on montre une séance. Ferrero France a déjà utilisé le cas dans ses séminaires internes.",
+          "implication": "Pour TBS Education, un partenariat pédagogique gagne en crédibilité quand on peut en montrer une séance réelle : prévoir pour un cas d’entreprise existant un format de preuve (séance ouverte, captation, débriefing publié), avec l’accord du partenaire.",
+          "limits": "Reportage réalisé à l’invitation de l’école ; ni effectif ni résultat pédagogique communiqués. Suivi d’un signal publié en S44, limité aux éléments nouveaux.",
+          "sources": [
+            {
+              "name": "Quand les étudiants de NEOMA « décarbonnent » un Kinder Bueno sous nos yeux !",
+              "publisher": "Business Cool",
+              "date": "24 novembre 2026",
+              "url": "https://business-cool.com/featured/neoma-cours-decarbonation-kinder-bueno/",
+              "type": "Reportage"
+            }
+          ]
+        },
+        {
+          "id": "s49-fastelier-fausse-startup",
+          "axis": "horschamp",
+          "actor": "Fairtrade Max Havelaar France / agence Andy",
+          "label": "Explorer",
+          "status": "Campagne révélée : pétition en cours",
+          "timing": "week",
+          "publicationDate": "2026-11-27",
+          "dateLabel": "Lancement le 18 novembre 2026 · révélation le 23 novembre · article du 27 novembre",
+          "title": "Max Havelaar invente une fausse startup pour rendre visibles les conditions de travail du textile",
+          "fact": "Le 27 novembre 2026, J’ai un pote dans la com décrit Fastelier, fausse startup créée par Max Havelaar France et l’agence Andy et lancée sur LinkedIn le 18 novembre : une plateforme d’enchères à la baisse entre ateliers français, sans prix minimum. Le 23 novembre, la campagne révèle la fiction et renvoie vers une pétition pour un volet social de la loi sur la fast fashion.",
+          "verdict": "Le dispositif rend tangible un sujet lointain en le transposant dans un cadre familier, puis convertit l’indignation en action. Il repose sur une tromperie temporaire, ce qui expose la confiance du public.",
+          "implication": "Pour TBS Education, un cas pédagogique ou d’engagement peut emprunter cette mécanique de transposition, à condition d’annoncer la fiction dès l’entrée et d’appuyer le débriefing sur des sources.",
+          "limits": "Inspiration hors ESR. L’audience annoncée (plus de 300 000 vues) n’est pas vérifiée ; aucun effet mesuré sur la pétition. Aucune performance n’est transposée.",
+          "sources": [
+            {
+              "name": "Max Havelaar et Andy inventent une fausse startup pour dénoncer les dérives de la fast fashion",
+              "publisher": "J’ai un pote dans la com",
+              "date": "27 novembre 2026",
+              "url": "https://jai-un-pote-dans-la.com/max-havelaar-andy-fausse-startup-denoncer-derives-fast-fashion/",
+              "type": "Presse communication"
+            },
+            {
+              "name": "Fastelier n’existe pas",
+              "publisher": "Fairtrade Max Havelaar France",
+              "date": "Non daté · consulté le 30 novembre 2026",
+              "url": "https://fastelier.fr/",
+              "type": "Page de campagne"
+            }
+          ]
+        }
+      ]
     }
   ],
   "editorialPolicy": {
