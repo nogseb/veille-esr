@@ -2341,6 +2341,497 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-11-24-s48",
+      "title": "Alternance, sélectivité et preuves — sélection S48 consolidée",
+      "date": "2026-11-24",
+      "dateLabel": "24 novembre 2026",
+      "period": "16 – 22 novembre 2026",
+      "periodStart": "2026-11-16",
+      "periodEnd": "2026-11-22",
+      "status": "S48 · Édition publiée",
+      "heroMeta": "S48 · Fenêtre 16 – 22 novembre 2026",
+      "readingMinutes": 9,
+      "intro": "L’alternance concentre les signaux de la semaine. KEDGE assume une baisse de ses contrats d’apprentissage pour « recruter mieux », le directeur de l’ISTEC anticipe un financement unitaire en recul, et le Sénat débat d’un plafonnement de l’exonération fiscale des apprentis. Les écoles précisent aussi des offres courtes ou de niche, vendues par leurs livrables (SKEMA) ou adossées à un partenaire sectoriel (emlyon et Bioforce). Des universités adaptent leurs règles d’évaluation face à la mobilisation. Aucun signal ne mesure encore d’effet sur les candidatures.",
+      "tbsStake": "Trois lectures utiles pour TBS Education : comparer sa trajectoire d’alternance et son reste à charge à ceux de KEDGE, en tenant compte du débat sénatorial sur la fiscalité des apprentis ; rendre lisibles, sur les fiches de formation continue, les livrables, le calendrier, le prix et le financement ; vérifier que les entreprises qui recrutent un alternant trouvent leurs réponses sur les pages de TBS Education.",
+      "featuredSignal": "s48-kedge-recruter-mieux-alternance",
+      "featuredTitle": "KEDGE réduit volontairement son alternance et veut « recruter mieux, pas plus ».",
+      "featuredFact": "2 000",
+      "featuredLabel": "STRATÉGIE INSTITUTIONNELLE · conférence de presse de KEDGE du 17 novembre 2026",
+      "featuredNote": "Objectif de contrats d’alternance de KEDGE d’ici 2029, contre 3 083 l’an dernier et 2 550 cette année selon Thotis ; l’école maintient le reste à charge demandé aux entreprises. Chiffres déclarés en conférence de presse.",
+      "notice": "Sélection consolidée de douze signaux à partir de deux collectes indépendantes, chaque signal ayant été revérifié : dix publications de la fenêtre, un dispositif observé et un contexte antérieur explicitement identifié. Trois signaux concernent SKEMA, qui publie beaucoup : effet de sélection possible. Une inspiration hors ESR est retenue pour sa mécanique transférable, jamais comme preuve de résultat pour TBS Education.",
+      "classification": {
+        "week": [
+          "s48-kedge-recruter-mieux-alternance",
+          "s48-senat-exoneration-apprentis",
+          "s48-istec-proximite-alternance",
+          "s48-skema-certificat-ia-rh",
+          "s48-emlyon-bioforce-humanitaire",
+          "s48-imtbs-iae-limoges-double-diplome",
+          "s48-skema-xjtu-preuve-duree",
+          "s48-skema-guide-recruteurs-alternance",
+          "s48-rouen-adaptations-pedagogiques",
+          "s48-the-ordinary-blood-drive"
+        ],
+        "observation": [
+          "s48-jour-resultats-admission-internationale"
+        ],
+        "context": [
+          "s48-abolir-ecoles-de-commerce"
+        ]
+      },
+      "actions": [
+        {
+          "title": "Comparer la trajectoire d’alternance de TBS Education à celle de KEDGE",
+          "owner": "Direction des programmes / relations entreprises / direction financière — proposés",
+          "horizon": "Avant la commission mixte paritaire sur le budget 2027 (mi-décembre)",
+          "result": "Une note d’une page, en complément de celle proposée en S47 : volumes d’alternance et reste à charge comparés aux chiffres publics de KEDGE, effet possible du plafonnement de l’exonération pour les apprentis et leurs familles, éléments de réponse à n’activer que si la mesure est adoptée.",
+          "signal": "s48-kedge-recruter-mieux-alternance"
+        },
+        {
+          "title": "Auditer deux fiches de formation continue courte",
+          "owner": "Executive Education / marketing digital — proposés",
+          "horizon": "J+14",
+          "result": "Une grille sur cinq critères (public, livrables, calendrier, prix, financement) appliquée à deux fiches de TBS Education et aux offres de SKEMA et d’emlyon, avec trois corrections au plus.",
+          "signal": "s48-skema-certificat-ia-rh"
+        },
+        {
+          "title": "Vérifier la réponse de TBS Education aux entreprises qui recrutent un alternant",
+          "owner": "Relations entreprises / marketing digital (SEO) — proposés",
+          "horizon": "Avant la campagne de recrutement d’alternants de janvier",
+          "result": "Un relevé des questions des employeurs (coûts, aides, calendrier, démarches) couvertes ou non par les pages de TBS Education, et la liste des pages à créer ou à mettre à jour.",
+          "signal": "s48-skema-guide-recruteurs-alternance"
+        }
+      ],
+      "coverage": {
+        "offre": "Trois signaux : le certificat IA et RH de SKEMA, le programme exécutif humanitaire d’emlyon et Bioforce, le double diplôme en apprentissage d’IMT-BS et de l’IAE de Limoges. Axe secondaire de KEDGE et du Sénat.",
+        "marque": "Un signal : l’entretien du directeur de l’ISTEC sur son positionnement de proximité. Axe secondaire de plusieurs signaux (preuves de SKEMA, geste de The Ordinary).",
+        "acquisition": "Deux signaux : le guide de SKEMA pour les employeurs et le jour des résultats d’admission internationale (ESCP, Audencia), ce dernier observé. Axe secondaire de la refonte web de KEDGE.",
+        "international": "Un signal : le programme conjoint de SKEMA avec Xi’an Jiaotong University. Aucun mouvement daté de la fenêtre n’a été établi sur Barcelone ou Casablanca ; ce n’est pas une preuve d’absence d’actualité.",
+        "marche": "Deux signaux : le plafonnement envisagé de l’exonération fiscale des apprentis au Sénat et les adaptations pédagogiques de l’Université de Rouen Normandie.",
+        "reputation": "Deux signaux : la stratégie de KEDGE, signal de la semaine, et la tribune « Il faut abolir les écoles de commerce », contexte antérieur à la fenêtre. Aucun classement ni aucune accréditation datés de la fenêtre n’ont été établis.",
+        "recherche": "Aucun signal principal ; l’Institut de la Supply Chain de KEDGE et le guide employeurs de SKEMA relèvent de cet axe en lecture secondaire.",
+        "horschamp": "Une inspiration : The Ordinary remplace le Black Friday par des collectes de sang. Aucune performance externe n’est transposée."
+      },
+      "perspectives": [
+        {
+          "id": "panorama",
+          "name": "Le panorama analytique",
+          "question": "Que retenir de cette édition ?",
+          "text": "L’alternance concentre les signaux de la semaine. KEDGE assume une baisse de ses contrats d’apprentissage pour « recruter mieux », le directeur de l’ISTEC anticipe un financement unitaire en recul, et le Sénat débat d’un plafonnement de l’exonération fiscale des apprentis. Les écoles précisent aussi des offres courtes ou de niche, vendues par leurs livrables (SKEMA) ou adossées à un partenaire sectoriel (emlyon et Bioforce). Des universités adaptent leurs règles d’évaluation face à la mobilisation. Aucun signal ne mesure encore d’effet sur les candidatures.",
+          "signals": [
+            "s48-kedge-recruter-mieux-alternance",
+            "s48-senat-exoneration-apprentis",
+            "s48-istec-proximite-alternance",
+            "s48-skema-certificat-ia-rh",
+            "s48-emlyon-bioforce-humanitaire",
+            "s48-rouen-adaptations-pedagogiques"
+          ]
+        },
+        {
+          "id": "fil-rouge",
+          "name": "Le fil rouge",
+          "question": "Qu’est-ce qui relie les sujets ?",
+          "text": "L’alternance relie la moitié de la sélection. Côté écoles, KEDGE réduit volontairement ses contrats sans baisser le reste à charge demandé aux entreprises, l’ISTEC la présente comme une modalité plutôt qu’une finalité, et IMT-BS s’allie à un IAE pour un master en apprentissage. Côté pouvoirs publics, le Sénat envisage de plafonner l’exonération fiscale des apprentis tout en jugeant que le soutien à l’apprentissage ne doit plus être raboté. Côté entreprises, SKEMA publie un guide pour recruter stagiaires et alternants. Le second fil est la preuve : livrables, volumes cumulés, horaires annoncés.",
+          "signals": [
+            "s48-kedge-recruter-mieux-alternance",
+            "s48-senat-exoneration-apprentis",
+            "s48-istec-proximite-alternance",
+            "s48-skema-certificat-ia-rh",
+            "s48-imtbs-iae-limoges-double-diplome",
+            "s48-skema-xjtu-preuve-duree",
+            "s48-skema-guide-recruteurs-alternance",
+            "s48-jour-resultats-admission-internationale"
+          ]
+        },
+        {
+          "id": "tensions",
+          "name": "Les tensions du secteur",
+          "question": "Quelles dynamiques faut-il lire ensemble ?",
+          "text": "Les écoles doivent démontrer la valeur de leurs diplômes, critiquée jusque dans la presse grand public, alors que l’alternance, qui finance une partie de leurs effectifs, se resserre côté aides publiques comme côté fiscalité des apprentis. Ces mouvements ne sont pas liés de cause à effet ; ils pèsent sur les mêmes arbitrages : volume ou sélectivité, croissance ou encadrement.",
+          "signals": [
+            "s48-kedge-recruter-mieux-alternance",
+            "s48-senat-exoneration-apprentis",
+            "s48-istec-proximite-alternance",
+            "s48-abolir-ecoles-de-commerce"
+          ]
+        },
+        {
+          "id": "concurrence",
+          "name": "La lecture concurrentielle",
+          "question": "Sur quels terrains les écoles cherchent-elles à se distinguer ?",
+          "text": "Trois terrains apparaissent. La sélectivité et l’international chez KEDGE, qui revendique une avance croissante sur TBS Education au SIGEM. La formation continue courte ou de niche, vendue par ses livrables (SKEMA) ou adossée à un partenaire sectoriel (emlyon et Bioforce). La preuve internationale par la durée et les volumes (SKEMA et Xi’an Jiaotong University). Ces éléments décrivent des positionnements affichés, pas leur efficacité.",
+          "signals": [
+            "s48-kedge-recruter-mieux-alternance",
+            "s48-istec-proximite-alternance",
+            "s48-skema-certificat-ia-rh",
+            "s48-emlyon-bioforce-humanitaire",
+            "s48-skema-xjtu-preuve-duree"
+          ]
+        }
+      ],
+      "traceability": {
+        "method": "Édition consolidée à partir de deux collectes indépendantes : les huit signaux de ChatGPT ont tous été revérifiés sur leurs pages sources et retenus, quatre signaux de Claude les complètent, et l’alerte post-fenêtre de ChatGPT sur KEDGE rejoint le signal KEDGE de Claude. Un relais sans fait nouveau ne remplace pas la date de la source primaire ; les pages non datées sont qualifiées comme dispositifs observés.",
+        "deduplication": "Relecture des éditions publiées S44 à S47. Le MSc Sales & Business Development de KEDGE (S45) et le second campus parisien d’Audencia (S46) ne sont pas repris. Le signal du Sénat prolonge celui de la Cour des comptes (S47) avec ses seuls éléments nouveaux ; celui de Rouen prolonge la situation des campus mobilisés (S47).",
+        "keyLimit": "Aucune carte ne démontre une variation des candidatures, de la conversion ou de l’insertion de TBS Education. Les chiffres de KEDGE sont déclaratifs et l’amendement sénatorial n’est pas adopté."
+      },
+      "excludedSignals": [
+        {
+          "title": "Planète Grandes Écoles, critère « progression de carrière » du classement Financial Times Master in Management 2026",
+          "reason": "Article du 15 novembre, avant la fenêtre ; la lecture des scores, dont celui de TBS Education, reste à vérifier sur le classement du Financial Times avant tout usage."
+        },
+        {
+          "title": "emlyon Tech School, CGE et propositions pour la présidentielle, Audencia second campus parisien",
+          "reason": "Annonces d’octobre et du début novembre, hors fenêtre ; le campus d’Audencia figure déjà en S46."
+        },
+        {
+          "title": "Espagne, annulation par le Tribunal suprême du décret sur les universités privées",
+          "reason": "Décision du 8 octobre, hors fenêtre ; à suivre pour Barcelone, sans fait nouveau daté de la fenêtre."
+        },
+        {
+          "title": "Publicité dans ChatGPT en France",
+          "reason": "Lancement fin août 2026 selon des sources secondaires, hors fenêtre ; aucune annonce nouvelle datée de la semaine."
+        }
+      ],
+      "signals": [
+        {
+          "id": "s48-kedge-recruter-mieux-alternance",
+          "axis": "reputation",
+          "actor": "KEDGE Business School",
+          "label": "Comparer",
+          "status": "Chiffres déclarés en conférence de presse : non audités",
+          "timing": "week",
+          "publicationDate": "2026-11-17",
+          "dateLabel": "Conférence de presse : 17 novembre 2026 · articles : 17, 19 et 23 novembre",
+          "title": "KEDGE veut « recruter mieux, pas plus » et réduit volontairement son alternance",
+          "fact": "Le 17 novembre 2026, KEDGE présente l’avancement de son plan stratégique : 4 700 nouveaux entrants à la rentrée 2026 (4 623 un an plus tôt), environ 1 200 internationaux (contre 1 000) et 2 550 contrats d’alternance, contre 3 083 l’an dernier, avec un objectif de 2 000 d’ici 2029. L’école annonce un Institut de la Supply Chain, 12 M€ pour ses systèmes d’information et 2,5 M€ pour l’IA.",
+          "verdict": "KEDGE assume une baisse de l’alternance sans réduire le reste à charge demandé aux entreprises, et met en avant sélectivité, enseignants de l’Ivy League et filières prioritaires (supply chain, vente, finance). Selon Business Cool et HEADway, l’école revendique une avance croissante sur TBS Education au SIGEM. HEADway fait aussi état d’1 M€ consacré cette année à la refonte de ses sites.",
+          "implication": "Pour TBS Education, trois points de comparaison : la trajectoire d’alternance et le reste à charge demandé aux entreprises, le message de sélectivité porté auprès des préparationnaires et des familles, et le chantier web de KEDGE, à observer à sa mise en ligne (architecture, parcours candidat, preuves mises en avant).",
+          "limits": "Chiffres déclarés par l’école, repris avec de légers écarts : Business Cool arrondit à 2 500 et 3 000 contrats. Le classement SIGEM n’a pas été recalculé. Le MSc Sales & Business Development, traité en S45 avec quatorze entreprises, est présenté ici avec treize. Business Cool présente les 2,5 M€ consacrés à l’IA comme inclus dans les 12 M€. Le montant de la refonte web provient d’un article du 23 novembre, postérieur à la fenêtre.",
+          "sources": [
+            {
+              "name": "Supply Chain, Ivy League : KEDGE renforce son offre de formation et l’employabilité de ses diplômés",
+              "publisher": "Thotis",
+              "date": "17 novembre 2026",
+              "url": "https://thotismedia.com/kedge-renforce-offre-formation-employabilite-diplomes/",
+              "type": "Article de presse spécialisée"
+            },
+            {
+              "name": "« Nous voulons recruter mieux, mais pas plus » : KEDGE centre sa stratégie sur la qualité des programmes",
+              "publisher": "Business Cool",
+              "date": "19 novembre 2026",
+              "url": "https://business-cool.com/actualites/actu-ecoles/kedge-30-annonces-plan-strategique-2026/",
+              "type": "Article de presse spécialisée"
+            },
+            {
+              "name": "KEDGE en 2027, changer d’échelle sans courir après la croissance",
+              "publisher": "Monde des Grandes Écoles",
+              "date": "19 novembre 2026",
+              "url": "https://www.mondedesgrandesecoles.fr/le-mindset-de-kedge-en-2027-changer-dechelle-sans-courir-apres-la-croissance/",
+              "type": "Article de presse spécialisée"
+            },
+            {
+              "name": "« Kedge va bien, très bien, même de mieux en mieux »",
+              "publisher": "Blog HEADway",
+              "date": "23 novembre 2026",
+              "url": "https://blog.headway-advisory.com/kedge-va-bien-tres-bien-meme-de-mieux-en-mieux/",
+              "type": "Analyse de cabinet de conseil"
+            }
+          ]
+        },
+        {
+          "id": "s48-senat-exoneration-apprentis",
+          "axis": "marche",
+          "actor": "Sénat (commission des finances)",
+          "label": "Surveiller",
+          "status": "Amendement adopté en commission : vote du Sénat le 9 décembre, puis commission mixte paritaire",
+          "timing": "week",
+          "publicationDate": "2026-11-20",
+          "dateLabel": "Rapport spécial déposé le 19 novembre 2026 · article du 20 novembre · vote solennel prévu le 9 décembre",
+          "title": "Budget 2027 : le Sénat veut plafonner l’exonération d’impôt des apprentis",
+          "fact": "Le 20 novembre 2026, L’Express Éducation rapporte qu’un amendement du rapporteur général, adopté en commission des finances du Sénat, plafonnerait à 5 469 € par an l’exonération d’impôt sur le revenu des apprentis et des stagiaires gratifiés, contre un SMIC annuel aujourd’hui (21 876 € en 2026). Gain attendu : environ 260 M€ en 2027. Le vote solennel est prévu le 9 décembre.",
+          "verdict": "La mesure ne vise ni l’aide aux employeurs ni le financement des CFA, mais le revenu imposable des familles qui déclarent un apprenti à charge : les bachelors et masters en alternance sont parmi les plus exposés. Dans son rapport sur la mission Travail et emploi, déposé la veille, la rapporteure spéciale de la même commission estime que le soutien public à l’apprentissage, « désormais sous pression, ne doit plus être raboté ».",
+          "implication": "Pour TBS Education, préparer, sans la publier, une réponse factuelle pour les candidats en alternance et leurs familles (rémunération, fiscalité, sources officielles), à activer seulement si la mesure figure dans la loi de finances définitive. À joindre à la note sur l’exposition de l’alternance proposée en S47.",
+          "limits": "Mesure non adoptée : elle peut être modifiée ou supprimée en séance ou en commission mixte paritaire. Texte de l’amendement non consulté ; montants repris de L’Express Éducation et du rapport spécial. Un cabinet d’avocats évoque un vote en séance le 23 novembre, après la fenêtre et non vérifié.",
+          "sources": [
+            {
+              "name": "Jusqu’ici, un apprenti ne déclarait presque rien aux impôts, le Sénat veut changer la règle dès 2027 : êtes-vous concerné ?",
+              "publisher": "L’Express Éducation",
+              "date": "20 novembre 2026",
+              "url": "https://lexpress-education.com/actualites/apprenti-declarait-rien-impot-senat-changer-regles-2027/",
+              "type": "Article de presse spécialisée"
+            },
+            {
+              "name": "Projet de loi de finances pour 2027 : Travail, emploi et administration des ministères sociaux (rapport général n° 156, tome III, annexe 32)",
+              "publisher": "Sénat",
+              "date": "19 novembre 2026",
+              "url": "https://www.senat.fr/rap/l26-156-332/l26-156-332.html",
+              "type": "Source primaire"
+            }
+          ]
+        },
+        {
+          "id": "s48-istec-proximite-alternance",
+          "axis": "marque",
+          "actor": "ISTEC Business School",
+          "label": "Surveiller",
+          "status": "Entretien déclaratif : projets annoncés, sans calendrier détaillé",
+          "timing": "week",
+          "publicationDate": "2026-11-18",
+          "dateLabel": "Entretien publié le 18 novembre 2026",
+          "title": "ISTEC : une école parisienne de taille humaine qui relativise l’alternance",
+          "fact": "Le 18 novembre 2026, le directeur général de l’ISTEC, Jean-Nicolas Mannoni, présente dans un entretien à HEADway une école « de taille humaine », professionnalisante, ancrée dans le 10e arrondissement de Paris. Quatorze enseignants permanents ont été recrutés, portant la faculté d’environ 28 à plus de 40. Le campus doit passer à environ 3 000 m², et les maquettes sont réécrites en vue d’une accréditation EFMD.",
+          "verdict": "L’école, qui se présente sur son site comme « la Grande École de Commerce n°1 en Alternance », décrit l’alternance comme une modalité pédagogique et non comme une finalité. Son directeur anticipe une baisse du financement unitaire de l’apprentissage, une concentration du marché au profit des écoles reconnues, et juge que les programmes post-bac en cinq ans attirent moins.",
+          "implication": "Pour TBS Education, l’entretien confirme que la reconnaissance (accréditations, faculté permanente, encadrement) devient un argument de différenciation sur l’alternance à Paris. À verser au suivi de la concurrence parisienne, sans action immédiate.",
+          "limits": "Entretien déclaratif publié par un cabinet de conseil ; aucun effectif étudiant communiqué. Le nom du directeur est orthographié « Manonni » dans l’entretien et « Mannoni » dans les autres sources.",
+          "sources": [
+            {
+              "name": "« A l’ISTEC la vie collective reste essentielle »",
+              "publisher": "Blog HEADway",
+              "date": "18 novembre 2026",
+              "url": "https://blog.headway-advisory.com/a-listec-la-vie-collective-reste-essentielle/",
+              "type": "Entretien"
+            }
+          ]
+        },
+        {
+          "id": "s48-skema-certificat-ia-rh",
+          "axis": "offre",
+          "actor": "SKEMA Business School (Executive Education)",
+          "label": "Comparer",
+          "status": "Offre annoncée : premières sessions en janvier 2027",
+          "timing": "week",
+          "publicationDate": "2026-11-17",
+          "dateLabel": "Annonce : 17 novembre 2026 · fiche consultée le 24 novembre · sessions : janvier et mars 2027",
+          "title": "SKEMA vend un certificat IA et RH par ses livrables",
+          "fact": "Le 17 novembre 2026, SKEMA annonce un certificat IA et RH : trois jours en présentiel sur son campus du Grand Paris, en deux séquences, pour 1 650 €, avec des sessions en janvier et mars 2027. La fiche promet des livrables nommés (bibliothèque de prompts RH, canevas de projet pilote, charte, feuille de route) et prépare à une certification enregistrée, mobilisable par le CPF sous conditions.",
+          "verdict": "L’offre se présente par ce que le participant emporte plutôt que par son programme. La certification enregistrée (RS7029) ouvre des financements qui pèsent dans la décision d’un public en activité : CPF, plan de développement des compétences de l’employeur.",
+          "implication": "Pour TBS Education, comparer deux fiches de formation continue courte sur cinq critères : public visé, livrables, calendrier, prix et financement. Vérifier que ces informations sont visibles avant la demande de brochure.",
+          "limits": "Sessions futures : ni remplissage ni résultat commercial publiés ; chaque session dépend d’un effectif minimum non chiffré. Tarif relevé le 24 novembre, sans précision fiscale.",
+          "sources": [
+            {
+              "name": "IA et ressources humaines : SKEMA lance un nouveau certificat pour piloter la transformation",
+              "publisher": "SKEMA Business School",
+              "date": "17 novembre 2026",
+              "url": "https://www.skema.edu/fr/news/ia-ressources-humaines-skema-lance-nouveau-certificat-piloter-transformation",
+              "type": "Source primaire"
+            },
+            {
+              "name": "Certificat IA et RH",
+              "publisher": "SKEMA Executive Education",
+              "date": "Non daté · consulté le 24 novembre 2026",
+              "url": "https://www.skema.edu/fr/executive-education/programmes-certifiants/certificat-ia-et-rh",
+              "type": "Page de programme"
+            }
+          ]
+        },
+        {
+          "id": "s48-emlyon-bioforce-humanitaire",
+          "axis": "offre",
+          "actor": "emlyon business school / Bioforce",
+          "label": "Comparer",
+          "status": "Partenariat signé : première session le 26 novembre 2026",
+          "timing": "week",
+          "publicationDate": "2026-11-19",
+          "dateLabel": "Signature : 18 novembre 2026 · communiqué : 19 novembre · sessions de novembre 2026 à décembre 2027",
+          "title": "emlyon et Bioforce lancent un programme exécutif en leadership humanitaire",
+          "fact": "Le 19 novembre 2026, emlyon et Bioforce annoncent un Executive Programme in Humanitarian Leadership & Strategy, signé la veille en présence de la Fondation Mérieux : plus de 100 heures en ligne et en anglais, neuf modules, trois sessions entre le 26 novembre 2026 et le 17 décembre 2027. Des bourses ciblent les professionnels humanitaires du Moyen-Orient et d’Afrique du Nord.",
+          "verdict": "emlyon entre sur une niche professionnelle par un partenaire reconnu du secteur, avec un format en ligne et anglophone et des bourses financées par des fondations (Fondation Mérieux, Community Jameel) : la formation continue sert aussi de levier international.",
+          "implication": "Pour TBS Education, ajouter à la grille de comparaison de la formation continue le critère du partenaire sectoriel : organisme de référence d’un métier, format, bourses. Grille de lecture, sans décision d’offre.",
+          "limits": "Prix non publié ; effectifs et critères de sélection non précisés. Communication des établissements.",
+          "sources": [
+            {
+              "name": "Bioforce et emlyon s’associent pour renforcer le leadership humanitaire",
+              "publisher": "emlyon business school",
+              "date": "19 novembre 2026",
+              "url": "https://em-lyon.com/fr/communiques/partenariat-bioforce-emlyon",
+              "type": "Source primaire"
+            }
+          ]
+        },
+        {
+          "id": "s48-imtbs-iae-limoges-double-diplome",
+          "axis": "offre",
+          "actor": "IMT Business School / IAE Limoges",
+          "label": "Surveiller",
+          "status": "Première promotion entrée en septembre 2026 : convention signée le 23 novembre",
+          "timing": "week",
+          "publicationDate": "2026-11-19",
+          "dateLabel": "Article du 19 novembre 2026 · signature de la convention : 23 novembre",
+          "title": "IMT-BS et l’IAE de Limoges associent leurs diplômes sur un master en apprentissage",
+          "fact": "Le 19 novembre 2026, Business Cool annonce la signature, le 23 novembre à l’IAE de Limoges, de la convention d’un double diplôme avec IMT Business School. Le parcours associe le master national Management de l’innovation de l’IAE et un diplôme d’établissement d’IMT-BS sur les compétences numériques avancées. Il se suit en deux ans en contrat d’apprentissage ; la première promotion est entrée en septembre 2026.",
+          "verdict": "Une grande école publique et un IAE additionnent leurs reconnaissances sur un même parcours en alternance. L’apprentissage au niveau master se joue aussi par alliances entre établissements publics, en région.",
+          "implication": "Pour TBS Education, suivre les doubles diplômes entre IAE et grandes écoles en alternance : ils s’adressent aux mêmes entreprises d’accueil que les MSc en alternance, avec un diplôme national de master.",
+          "limits": "Effectif de la première promotion, rythme d’alternance et entreprises partenaires non communiqués. Signature postérieure à la fenêtre ; l’annonce date du 19 novembre.",
+          "sources": [
+            {
+              "name": "IMT-BS et l’IAE Limoges s’associent pour former des managers de l’innovation",
+              "publisher": "Business Cool",
+              "date": "19 novembre 2026",
+              "url": "https://business-cool.com/actualites/actu-ecoles/iae-limoges-imt-bs-double-diplome-management-innovation/",
+              "type": "Article de presse spécialisée"
+            }
+          ]
+        },
+        {
+          "id": "s48-skema-xjtu-preuve-duree",
+          "axis": "international",
+          "actor": "SKEMA Business School / Xi’an Jiaotong University",
+          "label": "Comparer",
+          "status": "Communication institutionnelle : aucune donnée d’insertion",
+          "timing": "week",
+          "publicationDate": "2026-11-19",
+          "dateLabel": "Cérémonie : 31 octobre 2026 · publication : 19 novembre",
+          "title": "SKEMA prouve un partenariat chinois par ses volumes cumulés",
+          "fact": "Le 19 novembre 2026, SKEMA annonce la diplomation, le 31 octobre à Xi’an, de 60 étudiants du programme conjoint avec Xi’an Jiaotong University (Entrepreneurship & Innovation – Big Data and AI). Lancé en 2020, le programme a accueilli 540 étudiants sur sept promotions, dont 298 diplômés du MSc de SKEMA. Sa capacité annuelle est autorisée à passer de 60 à 120 étudiants depuis 2025.",
+          "verdict": "La preuve porte sur la durée et les volumes (promotions, diplômés, capacité autorisée) plutôt que sur l’annonce d’un accord. C’est un format réutilisable pour rendre un partenariat international crédible.",
+          "implication": "Pour TBS Education, vérifier que les pages internationales (Barcelone, Casablanca, partenariats) donnent des preuves chiffrées et datées : ancienneté, promotions, diplômés.",
+          "limits": "Communication de l’établissement ; cérémonie antérieure à la fenêtre. Troisième signal SKEMA de l’édition : SKEMA publie beaucoup, d’où un effet de sélection possible.",
+          "sources": [
+            {
+              "name": "60 nouveaux diplômés pour le programme conjoint SKEMA-XJTU",
+              "publisher": "SKEMA Business School",
+              "date": "19 novembre 2026",
+              "url": "https://www.skema.edu/fr/news/60-nouveaux-diplomes-programme-conjoint-skema-xjtu",
+              "type": "Source primaire"
+            }
+          ]
+        },
+        {
+          "id": "s48-skema-guide-recruteurs-alternance",
+          "axis": "acquisition",
+          "actor": "SKEMA Business School (relations entreprises)",
+          "label": "Comparer",
+          "status": "Contenu de marque publié : aucune donnée d’audience",
+          "timing": "week",
+          "publicationDate": "2026-11-18",
+          "dateLabel": "Publié le 18 novembre 2026",
+          "title": "SKEMA répond aux employeurs qui cherchent un stagiaire ou un alternant",
+          "fact": "Le 18 novembre 2026, SKEMA publie dans sa rubrique Relations entreprises un guide « Recruter stagiaires et alternants en 2026 : quels canaux ». Il compare sept canaux, dont les sites d’emploi, La Bonne Alternance, les écoles, LinkedIn et la cooptation, selon leur coût et leur délai, rappelle les aides à l’embauche d’apprentis et conseille de recruter de janvier à mars pour une rentrée d’automne.",
+          "verdict": "L’école se positionne comme ressource pour les employeurs sur une question courante de recherche, tout en présentant les écoles comme le canal « le plus qualitatif ». C’est un contenu d’acquisition auprès des entreprises, utile aussi au référencement, sur le versant employeur de l’alternance.",
+          "implication": "Pour TBS Education, vérifier qu’une page répond aux questions des entreprises qui recrutent un alternant ou un stagiaire (coûts, aides, calendrier, démarches) et qu’elle mène vers l’offre de TBS Education.",
+          "limits": "Contenu de marque, non neutre. Montants d’aide et règles à vérifier sur les sources officielles ; ils peuvent évoluer avec le budget 2027.",
+          "sources": [
+            {
+              "name": "Recruter stagiaires et alternants en 2026 : quels canaux",
+              "publisher": "SKEMA Business School",
+              "date": "18 novembre 2026",
+              "url": "https://www.skema.edu/fr/news/recruter-stagiaires-alternants-2026-quels-canaux",
+              "type": "Source primaire"
+            }
+          ]
+        },
+        {
+          "id": "s48-jour-resultats-admission-internationale",
+          "axis": "acquisition",
+          "actor": "ESCP Business School / Audencia",
+          "label": "Comparer",
+          "status": "Dispositif observé : aucun taux d’admission ni de confirmation publié",
+          "timing": "observation",
+          "dateLabel": "Pages consultées le 24 novembre 2026 · résultats ESCP publiés le 20 novembre à 14 h",
+          "title": "Admissions internationales : le jour des résultats comme étape de conversion",
+          "fact": "La page de résultats d’ESCP annonçait pour le 20 novembre 2026 à 14 h les résultats de la première session « Join A School in France » de son Master in Management, en même temps que ceux de trois autres voies d’admission. Le portail de résultats d’Audencia pour ce dispositif, consulté le 24 novembre, demande un numéro de dossier, un code candidat et une date de naissance.",
+          "verdict": "Une heure annoncée à l’avance, une page dédiée et un accès sécurisé structurent l’attente du candidat et le passage de l’admission à l’inscription. Le jour des résultats est un point de contact à part entière.",
+          "implication": "Pour TBS Education, cartographier le parcours d’un candidat international le jour des résultats (annonce de l’horaire, page de résultats, message aux admis, étapes suivantes) et repérer les ruptures.",
+          "limits": "Dispositif observé ; la page d’Audencia n’affiche pas de date de publication. La participation de TBS Education à ce dispositif n’a pas été vérifiée. Aucune performance n’est déduite.",
+          "sources": [
+            {
+              "name": "2026 shortlists and admission results",
+              "publisher": "ESCP Business School",
+              "date": "Non daté · consulté le 24 novembre 2026",
+              "url": "https://escp.eu/results",
+              "type": "Page de service"
+            },
+            {
+              "name": "Eligibility Results - Join a School in France",
+              "publisher": "Audencia",
+              "date": "Non daté · consulté le 24 novembre 2026",
+              "url": "https://resultats.audencia.com/3/jsf2025eligible",
+              "type": "Page de service"
+            }
+          ]
+        },
+        {
+          "id": "s48-rouen-adaptations-pedagogiques",
+          "axis": "marche",
+          "actor": "Université de Rouen Normandie",
+          "label": "Surveiller",
+          "status": "Délibération adoptée : situation locale et évolutive",
+          "timing": "week",
+          "publicationDate": "2026-11-20",
+          "dateLabel": "Message de la présidence et CFVU : 20 novembre 2026 · reprise en présentiel le 23 novembre",
+          "title": "Rouen : la mobilisation étudiante se traduit en règles d’évaluation",
+          "fact": "Le 20 novembre 2026, la présidence de l’Université de Rouen Normandie annonce que sa commission de la formation et de la vie universitaire a adopté, en présence d’une délégation du mouvement étudiant, des adaptations des modalités d’enseignement et d’évaluation du semestre. Les cours reprennent en présentiel « autant que possible » le 23 novembre ; l’obligation d’assiduité reste levée, hors évaluations.",
+          "verdict": "La mobilisation engagée en octobre contre Parcoursup et pour les moyens des universités produit désormais des décisions formelles sur les règles pédagogiques, et non plus seulement des fermetures de bâtiments. Une nouvelle journée de mobilisation est annoncée à Paris le 26 novembre.",
+          "implication": "Pour TBS Education, aucun effet direct. À suivre comme élément du contexte dans lequel les familles comparent la continuité des cours entre établissements, sans en faire un argument de communication.",
+          "limits": "Situation locale et évolutive ; le détail des mesures renvoie à la délibération n° 2026-50, non consultée. La date du 26 novembre provient d’un site d’actualité, sans appel des principales organisations.",
+          "sources": [
+            {
+              "name": "Message de la Présidence du 20 novembre",
+              "publisher": "Université de Rouen Normandie",
+              "date": "20 novembre 2026",
+              "url": "https://www.univ-rouen.fr/actualites/message-de-la-presidence-du-20-novembre/",
+              "type": "Source primaire"
+            },
+            {
+              "name": "Prochaine manifestation étudiante : jeudi 26 novembre à Paris",
+              "publisher": "Actu Alt Plus",
+              "date": "17 novembre 2026, mis à jour le 23 novembre",
+              "url": "https://www.actu-alt-plus.com/idees-solutions/prochaine-manifestation-etudiante-17-20-novembre-2026/43062/",
+              "type": "Site d’actualité"
+            }
+          ]
+        },
+        {
+          "id": "s48-abolir-ecoles-de-commerce",
+          "axis": "reputation",
+          "actor": "Courrier international / Chris Marquis (Cambridge Judge Business School)",
+          "label": "Explorer",
+          "status": "Tribune d’opinion traduite : contexte américain",
+          "timing": "context",
+          "publicationDate": "2026-10-18",
+          "dateLabel": "Tribune parue dans le New York Times le 18 octobre 2026 · traduction française : 18 novembre",
+          "title": "« Il faut abolir les écoles de commerce » : la critique du modèle arrive dans la presse française",
+          "fact": "Le 18 novembre 2026, Courrier international publie en français une tribune de Chris Marquis, professeur à la Judge Business School de Cambridge, parue le 18 octobre dans le New York Times. Il reproche aux écoles de commerce de diffuser une vision transactionnelle qui détourne les étudiants de leurs ambitions initiales. L’article cite un coût moyen record du MBA américain : 305 409 dollars, selon Bloomberg.",
+          "verdict": "La critique de la valeur des écoles de commerce (coût, finalité, retour sur investissement) circule désormais dans la presse française grand public. Elle vise le MBA américain, mais ses arguments sont repris par des familles qui comparent coût et débouchés.",
+          "implication": "Pour TBS Education, vérifier que les pages de programmes répondent aux objections de coût et de finalité (financement, insertion, engagement) avec des preuves datées, sans engager de débat public.",
+          "limits": "Tribune d’opinion d’abord parue le 18 octobre : contexte, pas fait nouveau. Article lu en partie, la suite étant réservée aux abonnés. Contexte américain, non transposable tel quel.",
+          "sources": [
+            {
+              "name": "« Il faut abolir les écoles de commerce »",
+              "publisher": "Courrier international, repris par Yahoo Actualités",
+              "date": "18 novembre 2026",
+              "url": "https://fr.news.yahoo.com/faut-abolir-%C3%A9coles-commerce-120011156.html",
+              "type": "Tribune traduite"
+            }
+          ]
+        },
+        {
+          "id": "s48-the-ordinary-blood-drive",
+          "axis": "horschamp",
+          "actor": "The Ordinary (DECIEM)",
+          "label": "Explorer",
+          "status": "Campagne annoncée : collectes du 27 au 29 novembre",
+          "timing": "week",
+          "publicationDate": "2026-11-19",
+          "dateLabel": "Article du 19 novembre 2026 · collectes : 27 au 29 novembre",
+          "title": "The Ordinary remplace le Black Friday par des collectes de sang",
+          "fact": "Le 19 novembre 2026, J’ai un pote dans la com rapporte que The Ordinary (groupe DECIEM) fermera son site et ses boutiques le 27 novembre, jour du Black Friday, pour la septième année. La marque organise des collectes de sang avec des organismes locaux à New York, Toronto et Londres, et à Copenhague du 27 au 29 novembre, sous le message « Not Everything We Need Is For Sale ».",
+          "verdict": "La marque convertit un refus commercial récurrent en action collective datée et vérifiable : la position de marque repose sur un geste plutôt que sur un discours.",
+          "implication": "Pour TBS Education, lors d’un temps fort de candidature ou d’orientation, se demander quel geste concret et vérifiable pourrait incarner un engagement déjà affiché, plutôt qu’une prise de parole.",
+          "limits": "Inspiration hors ESR ; aucune donnée de participation ni d’impact. Aucune performance n’est transposée.",
+          "sources": [
+            {
+              "name": "Pour le Black Friday, The Ordinary troque les promotions contre une campagne de don du sang",
+              "publisher": "J’ai un pote dans la com",
+              "date": "19 novembre 2026",
+              "url": "https://jai-un-pote-dans-la.com/the-ordinary-black-friday-collectes-sang-2026/",
+              "type": "Presse communication"
+            }
+          ]
+        }
+      ]
     }
   ],
   "editorialPolicy": {
