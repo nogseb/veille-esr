@@ -19,7 +19,9 @@ Le site ne contient ni base de données, ni formulaire, ni script de mesure d’
 | `scripts/serve.py` | Aperçu local, y compris sous `/veille-esr/` |
 | `scripts/check.py` | Contrôle des données, pages et liens locaux |
 | `scripts/test-interactions.cjs` | Tests des filtres, états vides, menu et impression, avec Node.js |
-| `scripts/social.html` | Source éditable de l’image de partage |
+| `scripts/social.html` | Source éditable de l’image de partage générale (accueil et pages de rubrique) |
+| `scripts/social-images.cjs` | Génère la vignette de partage de chaque édition dans `assets/social/`, avec Playwright |
+| `scripts/test-share-meta.py` | Contrôle des métadonnées de partage et des vignettes |
 | `dist/` | Fichiers compilés à publier uniquement dans le sous-répertoire cible |
 
 ## Construire et prévisualiser
@@ -39,6 +41,8 @@ Ouvrir `http://localhost:3000/veille-esr/`. La compilation n’appelle aucun ser
 Ajouter un objet dans le tableau `editions` de `content/editions.json`. Utiliser un identifiant et une date ISO uniques. Le générateur choisit automatiquement la date la plus récente pour l’accueil et crée une page permanente pour chaque édition. La section Archives liste seulement les éditions antérieures ; l’édition courante n’y est pas étiquetée comme archive. Les contenus précédents restent inchangés.
 
 Viser 8 à 16 signaux, avec un plafond de 16 et sans remplissage artificiel, hors champ compris, et zéro à trois suites. Chaque signal doit comporter un axe principal, son statut, des dates qualifiées, un fait, une implication, une limite et au moins une source HTTPS. Les suites pointent vers un signal de la même édition. `featuredSignal` désigne explicitement l’identifiant du signal majeur ; sa source est utilisée dans la carte principale. Vérifier la cohérence de `featuredTitle`, `featuredFact`, `featuredLabel` et `featuredNote` avec ce signal.
+
+Générer ensuite la vignette de partage de l’édition, puis compiler : `NODE_PATH=$(npm root -g) node scripts/social-images.cjs <identifiant>`. La compilation refuse une édition sans vignette dans `assets/social/`.
 
 Les chiffres d’affichage se recalculent à partir de l’édition. La durée de lecture reste indicative et doit être revue par l’éditeur. Ne pas transformer une première observation de page non datée en nouveauté hebdomadaire.
 
@@ -64,6 +68,14 @@ La génération hebdomadaire du contenu n’est pas automatisée dans cette vers
 Les liens de navigation et ressources des pages normales sont relatifs, pour fonctionner sous `/veille-esr/`. Les canoniques, le sitemap et les métadonnées sociales utilisent explicitement `https://nogues.app/veille-esr/`. Le `.htaccess` local fournit la page d’erreur du sous-site et désactive le listing de répertoires ; il ne modifie pas le `.htaccess` racine.
 
 Direction éditoriale inspirée de [veilleiaweb.digital](https://veilleiaweb.digital/). Police [Manrope](https://fonts.google.com/specimen/Manrope), distribuée sous SIL Open Font License. Les sources factuelles figurent dans chaque signal et sur la page Sources.
+
+## Partage et vignettes
+
+Chaque page publie des métadonnées Open Graph et des cartes Twitter/X : `og:locale` en `fr_FR`, titre, description, URL canonique, image absolue de 1200 × 630 pixels avec ses dimensions, son type et un texte alternatif. L’accueil et les pages de rubrique utilisent la vignette générale `assets/social.png` ; elles restent stables d’une semaine à l’autre pour éviter qu’un réseau social n’affiche une édition périmée depuis son cache.
+
+Chaque édition a sa propre vignette, `assets/social/<identifiant>.png`, et des métadonnées d’article : numéro de semaine, thème, période, nombre de signaux et signal à retenir, avec `article:published_time`. Pour partager une édition précise, utiliser son lien permanent `https://nogues.app/veille-esr/editions/<identifiant>/`.
+
+Les vignettes reprennent la charte de l’image générale (Oswald, Playfair Display, Manrope, rouge `#ff3e52`). `scripts/social-images.cjs` les produit à partir de `content/editions.json` ; la compilation ne l’appelle pas et reste sans dépendance externe. Après une mise en ligne, un réseau social peut conserver l’ancien aperçu quelques jours : l’outil d’inspection de LinkedIn permet de forcer sa mise à jour.
 
 ## Thèmes d’affichage
 

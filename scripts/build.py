@@ -5,6 +5,7 @@ import html
 import json
 import shutil
 import hashlib
+import re
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -47,8 +48,48 @@ def asset(path, name):
     return f"{path}assets/{name}?v={version}"
 
 
-def shell(route, title, description, body, active="edition", edition=None):
+SOCIAL_SIZE = (1200, 630)
+DEFAULT_SHARE_ALT = "Veille Concurrents & ESR de TBS Education : surveiller largement, publier peu, décider mieux."
+
+
+def share_label(edition):
+    """Numéro de semaine affiché dans les partages (S50), ou None pour une édition sans numéro."""
+    match = re.search(r"S(\d+)", edition.get("status", "")) or re.search(r"-s(\d+)", edition["id"])
+    return f"S{match.group(1)}" if match else None
+
+
+def share_period(edition):
+    """« 30 novembre – 6 décembre 2026 » devient « 30 novembre au 6 décembre 2026 »."""
+    raw = edition["period"].split(" · ")[0]
+    return raw.replace(" – ", " au ", 1) if " – " in raw else raw.replace("–", " au ", 1)
+
+
+def edition_share(edition):
+    """Titre, description et vignette de partage propres à une édition."""
+    label = share_label(edition)
+    short = edition["title"].split(" — ")[0]
+    named = f"Veille {label}" if label else f'Veille du {edition["dateLabel"]}'
+    image = f'social/{edition["id"]}.png'
+    if not (ROOT / "assets" / image).is_file():
+        raise ValueError(f'Missing share image assets/{image}: run scripts/social-images.cjs')
+    count = len(edition["signals"])
+    description = (f"Semaine du {share_period(edition)} · {count} signaux sourcés pour TBS Education. "
+                   f'À retenir : {edition["featuredTitle"]}')
+    return {
+        "page_title": f"{named} · {short}",
+        "title": f"Veille Concurrents & ESR {label} · {short}" if label else f"{named} · {short}",
+        "description": description,
+        "image": image,
+        "alt": (f"Vignette de la veille Concurrents & ESR de TBS Education, semaine du {share_period(edition)} : {short}. "
+                f'Signal à retenir ({edition["featuredFact"]}) : {edition["featuredTitle"]}'),
+        "type": "article",
+        "published": edition["date"],
+    }
+
+
+def shell(route, title, description, body, active="edition", edition=None, share=None):
     p = prefix(route)
+    share = share or {}
     nav = [("edition", "", "La veille"), ("archives", "archives/", "Archives"),
            ("axes", "axes/", "Les 8 axes"), ("sources", "sources/", "Sources"),
            ("methode", "methode/", "La méthode")]
@@ -59,7 +100,12 @@ def shell(route, title, description, body, active="edition", edition=None):
     links = "".join(nav_links)
     canonical = BASE + route
     robots = '<meta name="robots" content="noindex">' if route == "404/" else ""
-    social_image = BASE + asset("", "social.png")
+    share_title = share.get("title", f"{title} — TBS Education")
+    share_description = share.get("description", description)
+    social_image = BASE + asset("", share.get("image", "social.png"))
+    share_alt = share.get("alt", DEFAULT_SHARE_ALT)
+    article_meta = (f'<meta property="article:published_time" content="{esc(share["published"])}">'
+                    '<meta property="article:section" content="Veille Concurrents &amp; ESR">') if share.get("published") else ""
     readings = perspectives_footer(edition or EDITIONS[0], p) if route != "404/" and title != "Page introuvable" else ""
     perspectives_slot = "<!-- perspectives-slot -->"
     footer_readings = readings
@@ -77,11 +123,12 @@ def shell(route, title, description, body, active="edition", edition=None):
 <link rel="canonical" href="{esc(canonical)}">{robots}
 <meta name="theme-color" content="#111410">
 <script src="{asset(p, 'theme-init.js')}"></script>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Veille Concurrents & ESR">
-<meta property="og:title" content="{esc(title)} — TBS Education"><meta property="og:description" content="{esc(description)}">
-<meta property="og:url" content="{esc(canonical)}"><meta property="og:image" content="{social_image}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)} — TBS Education">
-<meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{social_image}">
+<meta property="og:locale" content="fr_FR"><meta property="og:type" content="{esc(share.get("type", "website"))}"><meta property="og:site_name" content="Veille Concurrents &amp; ESR · TBS Education">
+<meta property="og:title" content="{esc(share_title)}"><meta property="og:description" content="{esc(share_description)}">
+<meta property="og:url" content="{esc(canonical)}"><meta property="og:image" content="{esc(social_image)}">
+<meta property="og:image:type" content="image/png"><meta property="og:image:width" content="{SOCIAL_SIZE[0]}"><meta property="og:image:height" content="{SOCIAL_SIZE[1]}"><meta property="og:image:alt" content="{esc(share_alt)}">{article_meta}
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(share_title)}">
+<meta name="twitter:description" content="{esc(share_description)}"><meta name="twitter:image" content="{esc(social_image)}"><meta name="twitter:image:alt" content="{esc(share_alt)}">
 <link rel="icon" type="image/svg+xml" href="{asset(p, 'favicon.svg')}"><link rel="stylesheet" href="{asset(p, 'styles.css')}">
 <link rel="stylesheet" href="{asset(p, 'theme.css')}">
 <link rel="stylesheet" href="{asset(p, 'featured-source.css')}">
@@ -296,7 +343,8 @@ def main():
     for edition in EDITIONS:
         route = f'editions/{edition["id"]}/'
         routes.append((route, f'Édition du {edition["dateLabel"]}'))
-        write_page(route, shell(route, f'Veille du {edition["dateLabel"]}', edition["title"], edition_body(edition, True), edition=edition))
+        share = edition_share(edition)
+        write_page(route, shell(route, share["page_title"], share["description"], edition_body(edition, True), edition=edition, share=share))
     missing = page_intro("PAGE INTROUVABLE", "Ce lien n’existe pas.<br><span>Revenons à l’essentiel.</span>", "L’adresse demandée ne correspond à aucune page de veille.") + '<div class="container missing-link"><a href="../">Revenir à la veille actuelle</a></div>'
     write_page("404/", shell("404/", "Page introuvable", "Cette page n’existe pas.", missing))
     error_html = shell("", "Page introuvable", "Cette page n’existe pas.", missing.replace('href="../"', 'href="./"'))
