@@ -3216,6 +3216,402 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-07-s50",
+      "title": "Parcours hybrides, reconnaissance et preuves — sélection S50 consolidée",
+      "date": "2026-12-07",
+      "dateLabel": "7 décembre 2026",
+      "period": "30 novembre – 6 décembre 2026",
+      "periodStart": "2026-11-30",
+      "periodEnd": "2026-12-06",
+      "status": "S50 · Édition publiée",
+      "heroMeta": "S50 · Fenêtre 30 novembre – 6 décembre 2026",
+      "readingMinutes": 8,
+      "intro": "Les écoles rendent leurs parcours hybrides plus concrets : EM Normandie et CESI ouvrent un double diplôme manager-ingénieur accessible dans les deux sens, SKEMA et Centrale Lille font vivre leur bachelor commun à des lycéens. La reconnaissance reste la condition du recrutement : le concours BCE 2027, dont les inscriptions ouvrent le 7 décembre, réunit dix-sept écoles, Brest Business School en étant suspendue faute de grade de master. À l’Assemblée, le projet de loi sur le supérieur privé arrive en commission le 8 décembre. Aucun signal ne mesure encore d’effet sur les candidatures.",
+      "tbsStake": "Trois lectures utiles pour TBS Education : présenter les doubles diplômes et les parcours hybrides par profil d’entrée ; rendre visibles, pendant les inscriptions au concours BCE, les preuves de reconnaissance (grade de master, visa, accréditations) ; instruire ce que le projet de loi sur le supérieur privé changerait aux conditions d’inscription et de remboursement.",
+      "featuredSignal": "s50-em-normandie-cesi-double-diplome",
+      "featuredTitle": "EM Normandie et CESI ouvrent un double diplôme manager-ingénieur accessible dans les deux sens.",
+      "featuredFact": "2 diplômes",
+      "featuredLabel": "OFFRE ET RECRUTEMENT · annonce du 1er décembre 2026",
+      "featuredNote": "Après la troisième année du PGE, les étudiants de l’EM Normandie rejoignent le cycle ingénieur de CESI ; les élèves ingénieurs de CESI intègrent le M2 du PGE. Durée, places, frais et première rentrée ne sont pas publiés.",
+      "notice": "Sélection consolidée de neuf signaux à partir de deux collectes indépendantes, chaque signal ayant été revérifié : six publications de la fenêtre, un dispositif observé et deux décisions de la semaine précédente, présentées comme contexte. Sept des neuf signaux de ChatGPT sont retenus, l’un requalifié. Une inspiration hors ESR est retenue pour sa mécanique, jamais comme preuve de résultat pour TBS Education.",
+      "classification": {
+        "week": [
+          "s50-em-normandie-cesi-double-diplome",
+          "s50-skema-centrale-immersion-lyceens",
+          "s50-sies-reussite-master-2025",
+          "s50-aacsb-raisonnement-visible",
+          "s50-skema-onet-alternance",
+          "s50-amnesty-message-vocal"
+        ],
+        "observation": [
+          "s50-amba-bga-ia-ecoles"
+        ],
+        "context": [
+          "s50-bce-2027-brest-suspendue",
+          "s50-pjl-superieur-prive-assemblee"
+        ]
+      },
+      "actions": [
+        {
+          "title": "Présenter un double diplôme existant par profil d’entrée",
+          "owner": "Programmes / marketing digital — proposés",
+          "horizon": "J+14",
+          "result": "Un tableau validé par le programme pour un double diplôme de TBS Education : profil d’entrée, étapes, durée, diplômes obtenus et prochaine démarche.",
+          "signal": "s50-em-normandie-cesi-double-diplome"
+        },
+        {
+          "title": "Rendre visibles les preuves de reconnaissance pendant les inscriptions au concours",
+          "owner": "Admissions / marketing digital — proposés",
+          "horizon": "Avant la clôture des inscriptions BCE (11 janvier 2027)",
+          "result": "Un relevé des pages d’admission post-prépa de TBS Education : grade de master, visa, accréditations, dates de validité et sources officielles affichés ou non, avec trois corrections au plus.",
+          "signal": "s50-bce-2027-brest-suspendue"
+        },
+        {
+          "title": "Instruire l’effet du projet de loi sur le supérieur privé",
+          "owner": "Direction juridique / admissions — proposés",
+          "horizon": "Avant la séance publique du 15 décembre",
+          "result": "Une note d’une page : TBS Education est-elle concernée, quelles conditions d’inscription, d’acompte et de remboursement sont publiées aujourd’hui, quelles pages adapter si le texte est adopté.",
+          "signal": "s50-pjl-superieur-prive-assemblee"
+        }
+      ],
+      "coverage": {
+        "offre": "Deux signaux : le double diplôme EM Normandie–CESI et, en contexte, le concours BCE 2027 sans Brest Business School. Axe secondaire de SKEMA–Centrale Lille et de SKEMA–Onet.",
+        "marque": "Aucun signal principal ; axe secondaire de la note du SIES (usage des chiffres de preuve). Le cas d’Exeter proposé par ChatGPT n’a pas pu être rouvert.",
+        "acquisition": "Un signal : l’immersion de lycéens organisée par SKEMA et Centrale Lille. Axe secondaire du projet de loi sur le supérieur privé (conditions d’inscription) et de la campagne d’Amnesty International.",
+        "international": "Aucun signal principal : le bilan d’accueil de Clermont School of Business proposé par ChatGPT n’a pas pu être rouvert, et aucun mouvement daté de la fenêtre n’a été établi sur Barcelone ou Casablanca. Ce n’est pas une preuve d’absence d’actualité.",
+        "marche": "Deux signaux : la réussite en master à l’université (SIES) et, en contexte, le calendrier du projet de loi sur le supérieur privé.",
+        "reputation": "Un signal : l’enquête AMBA–BGA sur l’IA dans les écoles, en dispositif observé. Le classement du Financial Times des business schools européennes, paru le 7 décembre, est postérieur à la fenêtre.",
+        "recherche": "Deux signaux : le retour de pratique publié par AACSB Insights et le partenariat SKEMA–Onet.",
+        "horschamp": "Une inspiration : le Marathon d’écriture d’Amnesty International par message vocal. Aucune performance externe n’est transposée."
+      },
+      "perspectives": [
+        {
+          "id": "panorama",
+          "name": "Le panorama analytique",
+          "question": "Que retenir de cette édition ?",
+          "text": "Les écoles rendent leurs parcours hybrides plus concrets : EM Normandie et CESI ouvrent un double diplôme manager-ingénieur accessible dans les deux sens, SKEMA et Centrale Lille font vivre leur bachelor commun à des lycéens. La reconnaissance reste la condition du recrutement : le concours BCE 2027, dont les inscriptions ouvrent le 7 décembre, réunit dix-sept écoles, Brest Business School en étant suspendue faute de grade de master. À l’Assemblée, le projet de loi sur le supérieur privé arrive en commission le 8 décembre. Aucun signal ne mesure encore d’effet sur les candidatures.",
+          "signals": [
+            "s50-em-normandie-cesi-double-diplome",
+            "s50-skema-centrale-immersion-lyceens",
+            "s50-bce-2027-brest-suspendue",
+            "s50-pjl-superieur-prive-assemblee"
+          ]
+        },
+        {
+          "id": "fil-rouge",
+          "name": "Le fil rouge",
+          "question": "Qu’est-ce qui relie les sujets ?",
+          "text": "La preuve relie la sélection. Côté offre, EM Normandie, CESI, SKEMA et Centrale Lille montrent leurs parcours hybrides par des chemins d’accès et des immersions plutôt que par des annonces. Côté cadre, le grade de master ouvre ou ferme l’accès au concours BCE, le projet de loi encadre ce que l’école promet au moment de l’inscription, et la note du SIES rappelle qu’un taux n’a de sens qu’avec sa cohorte et son périmètre.",
+          "signals": [
+            "s50-em-normandie-cesi-double-diplome",
+            "s50-skema-centrale-immersion-lyceens",
+            "s50-bce-2027-brest-suspendue",
+            "s50-pjl-superieur-prive-assemblee",
+            "s50-sies-reussite-master-2025"
+          ]
+        },
+        {
+          "id": "tensions",
+          "name": "Les tensions du secteur",
+          "question": "Quelles dynamiques faut-il lire ensemble ?",
+          "text": "La régulation se resserre (grade de master, projet de loi sur le supérieur privé) au moment où les écoles multiplient les partenariats et les parcours hybrides pour se distinguer. Ces mouvements ne sont pas liés de cause à effet ; ils posent la même question : ce que l’école peut prouver et garantir à l’inscription.",
+          "signals": [
+            "s50-bce-2027-brest-suspendue",
+            "s50-pjl-superieur-prive-assemblee",
+            "s50-em-normandie-cesi-double-diplome",
+            "s50-amba-bga-ia-ecoles"
+          ]
+        },
+        {
+          "id": "concurrence",
+          "name": "La lecture concurrentielle",
+          "question": "Sur quels terrains les écoles cherchent-elles à se distinguer ?",
+          "text": "Trois terrains apparaissent. La double compétence manager-ingénieur (EM Normandie et CESI, SKEMA et Centrale Lille). Le versant entreprise de l’alternance, avec des partenaires nommés (SKEMA et Onet). La démonstration d’une pédagogie face à l’IA par des pratiques observables plutôt que par des promesses. Ce sont des positionnements affichés, pas des résultats.",
+          "signals": [
+            "s50-em-normandie-cesi-double-diplome",
+            "s50-skema-centrale-immersion-lyceens",
+            "s50-aacsb-raisonnement-visible",
+            "s50-skema-onet-alternance"
+          ]
+        }
+      ],
+      "traceability": {
+        "method": "Édition consolidée à partir de deux collectes indépendantes : les neuf signaux de ChatGPT ont été rouverts quand leurs pages étaient accessibles ; sept sont retenus, dont un requalifié en dispositif observé, deux sont écartés faute de pouvoir être rouverts. Deux signaux de Claude les complètent, tous deux des rattrapages de la semaine précédente présentés en contexte. Un relais sans fait nouveau ne remplace pas la date de la décision ou de la source primaire.",
+        "deduplication": "Relecture des éditions publiées S44 à S49. Le signal sur Mon Master (S49) n’est pas repris ; la note du SIES sur la réussite en master mesure autre chose et est présentée comme telle. Les oraux d’HEC Paris (S49) et le guide de SKEMA pour les employeurs (S48) servent de repères, sans être repris. La suspension de Brest Business School n’avait pas été retenue en S49.",
+        "keyLimit": "Aucune carte ne démontre une variation des candidatures, de la conversion ou de l’insertion de TBS Education. Le projet de loi sur le supérieur privé n’est pas adopté et son application aux établissements consulaires reste à instruire."
+      },
+      "excludedSignals": [
+        {
+          "title": "Clermont School of Business, 534 nouveaux étudiants internationaux (ChatGPT S50-05)",
+          "reason": "Page de l’école introuvable par recherche depuis cette session : chiffres non revérifiés."
+        },
+        {
+          "title": "Exeter et Deakin, hub de ressources climat pour les PME (ChatGPT S50-06)",
+          "reason": "Article d’EFMD et hub non retrouvés par recherche depuis cette session ; dispositif étranger sans date de lancement."
+        },
+        {
+          "title": "Classement du Financial Times des business schools européennes 2026",
+          "reason": "Paru le 7 décembre, après la fenêtre : à traiter en S51."
+        },
+        {
+          "title": "emlyon, PGE gratuit pour les boursiers des échelons 4 à 7",
+          "reason": "Annonce du 28 avril 2026, hors fenêtre."
+        }
+      ],
+      "signals": [
+        {
+          "id": "s50-em-normandie-cesi-double-diplome",
+          "axis": "offre",
+          "actor": "EM Normandie / CESI École d’Ingénieurs",
+          "label": "Comparer",
+          "status": "Annoncé : modalités de démarrage non publiées",
+          "timing": "week",
+          "publicationDate": "2026-12-01",
+          "dateLabel": "Communiqué commun et article du 1er décembre 2026",
+          "title": "EM Normandie et CESI ouvrent un double diplôme manager-ingénieur dans les deux sens",
+          "fact": "Le 1er décembre 2026, EM Normandie et CESI École d’Ingénieurs annoncent un double diplôme associant le PGE de l’EM Normandie et le titre d’ingénieur de CESI. Après leur troisième année, les étudiants de l’EM Normandie suivent la première année du Master AI, Digital Innovation & Business Transformation, puis le cycle ingénieur de CESI ; les élèves ingénieurs de CESI rejoignent en dernière année le M2 du PGE.",
+          "verdict": "La double compétence manager-ingénieur devient lisible quand chaque profil voit son propre chemin d’accès, avec un projet de fin d’études et un stage encadrés par les deux écoles. Le format s’ajoute aux alliances entre écoles de management et d’ingénieurs déjà observées.",
+          "implication": "Pour TBS Education, sur la page d’un double diplôme existant, présenter pour chaque profil d’entrée les étapes, la durée et les diplômes obtenus, validés par le programme.",
+          "limits": "Durée totale, nombre de places, frais et date de première rentrée non publiés. La version ChatGPT relève une coopération antérieure entre les deux écoles : la nouveauté absolue du dispositif n’est pas affirmée.",
+          "sources": [
+            {
+              "name": "Grandes écoles : un double diplôme pour décrocher le PGE de l’EM Normandie et le titre d’ingénieur avec CESI",
+              "publisher": "Thotis",
+              "date": "1er décembre 2026",
+              "url": "https://thotismedia.com/double-diplome-decrocher-pge-em-normandie-titre-ingenieur-cesi/",
+              "type": "Article de presse spécialisée"
+            }
+          ]
+        },
+        {
+          "id": "s50-bce-2027-brest-suspendue",
+          "axis": "offre",
+          "actor": "Banque commune d’épreuves (BCE) / Brest Business School",
+          "label": "Surveiller",
+          "status": "Inscriptions au concours du 7 décembre 2026 au 11 janvier 2027",
+          "timing": "context",
+          "publicationDate": "2026-11-24",
+          "dateLabel": "Vote du conseil de la BCE le 24 novembre 2026 · articles des 1er et 3 décembre · inscriptions du 7 décembre 2026 au 11 janvier 2027",
+          "title": "Concours BCE 2027 : dix-sept écoles, Brest Business School suspendue faute de grade de master",
+          "fact": "Le 24 novembre 2026, le conseil de la BCE a voté la suspension pour un an de la participation de Brest Business School, dont le Programme Grande École a perdu son grade de master en juin. Le concours 2027 réunit donc dix-sept écoles membres, dont Mister Prépa publie les coefficients le 3 décembre. Les inscriptions ouvrent le 7 décembre 2026 et ferment le 11 janvier 2027.",
+          "verdict": "Le grade de master n’est pas qu’un label : il conditionne l’accès au principal vivier post-prépa. Selon L’Étudiant, Brest Business School répond par une bourse « Talent » couvrant une année de scolarité et vise une régularisation à l’automne 2027 devant la CEFDG ; son programme garde le visa de l’État jusqu’au 31 août 2028.",
+          "implication": "Pour TBS Education, pendant la période d’inscription au concours, vérifier que les pages d’admission rendent visibles les preuves de reconnaissance (grade de master, visa, accréditations) et leur date de validité, sans commenter la situation d’une autre école.",
+          "limits": "Décision antérieure à la fenêtre : rattrapage présenté en contexte pour la période d’inscription qui s’ouvre, sans en faire une nouveauté. Communiqué de la BCE non rouvert ; date du vote rapportée par Mister Prépa. Selon Mister Prépa, les coefficients de TBS Education ne changent pas en 2027.",
+          "sources": [
+            {
+              "name": "Frais d’inscription au concours BCE 2027 : le tableau école par école",
+              "publisher": "Mister Prépa",
+              "date": "1er décembre 2026",
+              "url": "https://misterprepa.net/?p=185117",
+              "type": "Média spécialisé"
+            },
+            {
+              "name": "L’école de commerce de Brest (BBS) est retirée du concours BCE 2027",
+              "publisher": "L’Étudiant",
+              "date": "3 décembre 2026",
+              "url": "https://www.letudiant.fr/etudes/ecole-de-commerce/l-ecole-de-commerce-de-brest-bbs-est-retiree-du-concours-bce-2027.html",
+              "type": "Article de presse spécialisée"
+            },
+            {
+              "name": "Coefficients BCE et ECRICOME 2027 : tous les coefficients par école (ECG, ECT et littéraires)",
+              "publisher": "Mister Prépa",
+              "date": "3 décembre 2026",
+              "url": "https://misterprepa.net/?p=185240",
+              "type": "Média spécialisé"
+            },
+            {
+              "name": "Brest Business School poursuit son développement et prépare activement la reconquête de son Grade de Master",
+              "publisher": "Brest Business School",
+              "date": "18 juin 2026",
+              "url": "https://brest-bs.com/wp-content/uploads/2026/06/BBS-CP-Perte-Grade-de-Master-Juin-2026.pdf",
+              "type": "Source primaire"
+            },
+            {
+              "name": "Concours BCE 2027 : calendrier, écoles, épreuves, tarifs",
+              "publisher": "Major Prépa",
+              "date": "16 novembre 2026",
+              "url": "https://major-prepa.com/concours/concours-bce-2027-calendrier-ecoles-epreuves-tarifs/",
+              "type": "Média spécialisé"
+            }
+          ]
+        },
+        {
+          "id": "s50-pjl-superieur-prive-assemblee",
+          "axis": "marche",
+          "actor": "Assemblée nationale / ministère de l’Enseignement supérieur",
+          "label": "Surveiller",
+          "status": "Examen en commission à partir du 8 décembre, séance publique le 15 décembre",
+          "timing": "context",
+          "publicationDate": "2026-11-25",
+          "dateLabel": "Article du 25 novembre 2026 · commission à partir du 8 décembre · séance publique le 15 décembre",
+          "title": "Supérieur privé : le projet de loi arrive à l’Assemblée, l’article sur la résiliation et les arrhes en débat",
+          "fact": "Le 25 novembre 2026, Thotis annonce le calendrier d’examen à l’Assemblée du projet de loi sur la régulation de l’enseignement supérieur privé, adopté par le Sénat en juin : audition du ministre le 7 décembre, examen en commission des affaires culturelles à partir du 8 décembre, séance publique le 15 décembre. Anne Genetet en est la rapporteure. L’article 8, sur la résiliation et les arrhes, concentre une part des critiques.",
+          "verdict": "Le texte touche directement le parcours d’inscription : ce qu’un étudiant peut annuler et récupérer après avoir réservé sa place. Son adoption changerait les conditions dans lesquelles les écoles privées sécurisent leurs inscriptions.",
+          "implication": "Pour TBS Education, instruire avec le service juridique si le texte s’appliquerait à elle, et recenser dès maintenant les conditions d’inscription, d’acompte et de remboursement publiées sur ses pages.",
+          "limits": "Article du 25 novembre, dans la fenêtre S49 : rattrapage présenté en contexte. Calendrier confirmé à AEF info par le président de la commission, rapporté par Thotis. Rédaction de l’article 8 adoptée par le Sénat non consultée ; application aux établissements consulaires à instruire.",
+          "sources": [
+            {
+              "name": "Régulation de l’enseignement supérieur privé : le projet de loi sera examiné à l’Assemblée le 15 décembre 2026",
+              "publisher": "Thotis",
+              "date": "25 novembre 2026",
+              "url": "https://thotismedia.com/regulation-enseignement-superieur-prive-le-pjl-examine-assemblee-15-decembre-2026/",
+              "type": "Article de presse spécialisée"
+            }
+          ]
+        },
+        {
+          "id": "s50-skema-centrale-immersion-lyceens",
+          "axis": "acquisition",
+          "actor": "SKEMA Business School / Centrale Lille",
+          "label": "Comparer",
+          "status": "Événement réalisé : aucune donnée de fréquentation",
+          "timing": "week",
+          "publicationDate": "2026-12-03",
+          "dateLabel": "Immersion du 2 décembre 2026 · compte rendu du 3 décembre",
+          "title": "SKEMA et Centrale Lille font vivre leur bachelor commun à des lycéens",
+          "fact": "Le 3 décembre 2026, SKEMA rend compte d’un après-midi d’immersion organisé la veille avec Centrale Lille pour des lycéens : un cours de management chez SKEMA, puis un atelier ingénieur-manager à Centrale Lille, avec découverte des deux campus lillois. L’événement présentait le Bachelor in Technology, AI & Sustainable Business, programme commun aux deux établissements.",
+          "verdict": "Le format fait éprouver la complémentarité de deux écoles avant la candidature, au moment où les lycéens préparent leurs vœux. Il s’agit d’un événement réalisé, sans nouveau programme annoncé.",
+          "implication": "Pour TBS Education, dans une immersion existante, relier chaque séquence à une question que se pose le candidat et recueillir à la sortie ce qu’elle lui a permis de comprendre.",
+          "limits": "Ni fréquentation ni effet sur les candidatures publiés. Compte rendu rédigé par l’école.",
+          "sources": [
+            {
+              "name": "SKEMA x Centrale Lille : les lycéens en immersion entre ingénierie et management",
+              "publisher": "SKEMA Business School",
+              "date": "3 décembre 2026",
+              "url": "https://www.skema.edu/fr/news/skema-x-centrale-lille-lyceens-immersion-entre-ingenierie-management",
+              "type": "Source primaire"
+            }
+          ]
+        },
+        {
+          "id": "s50-sies-reussite-master-2025",
+          "axis": "marche",
+          "actor": "Ministère de l’Enseignement supérieur (SIES)",
+          "label": "Surveiller",
+          "status": "Données publiques : cohorte entrée en master en 2022",
+          "timing": "week",
+          "publicationDate": "2026-12-03",
+          "dateLabel": "Note flash n° 2026-32 de décembre 2026 · diffusion le 3 décembre selon le calendrier du SIES",
+          "title": "Réussite en master à l’université : 78 % des entrants de 2022 diplômés en deux ou trois ans",
+          "fact": "Début décembre 2026, le ministère publie la note du SIES sur la réussite en master à l’université : 78,0 % des étudiants entrés en M1 en 2022 obtiennent leur diplôme en deux ou trois ans, 2 points de plus que la cohorte précédente, et 68,6 % en deux ans. Les écarts vont de 72,0 % en arts, lettres, langues et sciences humaines à 85,2 % en droit et science politique.",
+          "verdict": "Depuis la sélection à l’entrée en master en 2017, la réussite progresse nettement : +16,2 points en deux ans entre les cohortes 2016 et 2022. Ce taux décrit des étudiants déjà admis ; il complète le bilan de Mon Master (S49) sans mesurer la même chose.",
+          "implication": "Pour TBS Education, pour chaque chiffre de preuve affiché (réussite, insertion, admission), préciser le diplôme, la cohorte, le périmètre et le délai de mesure, afin d’éviter les comparaisons trompeuses avec les données universitaires.",
+          "limits": "Champ universitaire, non comparable aux programmes des écoles. Jour de diffusion repris du calendrier du SIES cité par la version ChatGPT, non rouvert ici. Économie-gestion non détaillée dans la note.",
+          "sources": [
+            {
+              "name": "Parcours et réussite en master à l’université : les résultats de la session 2025",
+              "publisher": "SIES",
+              "date": "Décembre 2026",
+              "url": "https://www.enseignementsup-recherche.gouv.fr/fr/parcours-et-reussite-en-master-l-universite-les-resultats-de-la-session-2025-104736",
+              "type": "Source primaire"
+            },
+            {
+              "name": "Note flash n° 32, réussite en master (PDF)",
+              "publisher": "SIES",
+              "date": "Décembre 2026",
+              "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-12/NF%20SIES%2026-32%20R%C3%A9ussite%20en%20master.pdf",
+              "type": "Source primaire"
+            }
+          ]
+        },
+        {
+          "id": "s50-amba-bga-ia-ecoles",
+          "axis": "reputation",
+          "actor": "AMBA & BGA",
+          "label": "Explorer",
+          "status": "Enquête déclarative internationale : rapport complet annoncé",
+          "timing": "observation",
+          "dateLabel": "Page du magazine non datée, consultée le 7 décembre 2026 · relais de HEADway le 4 décembre",
+          "title": "IA dans les business schools : 18 % des dirigeants déclarent une intégration à l’échelle de l’établissement",
+          "fact": "Le magazine Business Impact de BGA (numéro 5 de 2026) présente une enquête d’AMBA et BGA auprès de 114 responsables d’écoles : 18 % déclarent l’IA largement intégrée dans leur établissement, 44 % l’utilisent dans certains domaines ou programmes, 29 % en sont aux petits pilotes. Le marketing et la communication concernent 44 % des répondants, les admissions et le recrutement 19 %.",
+          "verdict": "La plupart des écoles restent entre pilotes et usages partiels ; le premier frein cité est l’intégrité académique (53 %). Les usages en marketing et en admissions restent minoritaires.",
+          "implication": "Pour TBS Education, documenter dans une fiche commune les usages de l’IA déjà en place en marketing et en admissions (responsable, public, périmètre, règle de validation), pour pouvoir en parler avec des faits.",
+          "limits": "Enquête internationale déclarative, sans représentativité française ; période de l’enquête et rapport complet non consultés. Le relais HEADway du 4 décembre n’a pas pu être rouvert : la page du magazine, non datée, est qualifiée en dispositif observé.",
+          "sources": [
+            {
+              "name": "BGA’s Business Impact magazine: Issue 5, 2026, Volume 33 (page 14)",
+              "publisher": "BGA",
+              "date": "Non daté · consulté le 7 décembre 2026",
+              "url": "https://online.flippingbook.com/view/200688746/14/",
+              "type": "Magazine d’association"
+            }
+          ]
+        },
+        {
+          "id": "s50-aacsb-raisonnement-visible",
+          "axis": "recherche",
+          "actor": "AACSB Insights / University of South Carolina Upstate",
+          "label": "Explorer",
+          "status": "Retour de pratique : aucune mesure d’effet",
+          "timing": "week",
+          "publicationDate": "2026-11-30",
+          "dateLabel": "Article du 30 novembre 2026 · pratique de l’automne 2026",
+          "title": "AACSB Insights : deux outils simples pour rendre visible le raisonnement des étudiants face à l’IA",
+          "fact": "Le 30 novembre 2026, AACSB Insights publie le témoignage de Jingyun Hu, enseignante en business analytics à l’University of South Carolina Upstate. Elle demande aux étudiants un rapport réflexif repérant au moins une erreur ou omission de l’IA, classée et vérifiée, et utilise une page web accessible par QR code pour recueillir en direct leurs réponses et repérer les notions mal comprises avant les évaluations.",
+          "verdict": "L’évaluation se déplace du produit vers la démarche, comme pour les oraux d’HEC Paris relevés en S49. C’est un retour de pratique sur un seul cours, sans mesure d’effet.",
+          "implication": "Pour TBS Education, pour valoriser une innovation pédagogique, montrer une consigne réelle, une production anonymisée autorisée et ce que l’enseignant peut observer, plutôt qu’une promesse générale sur l’IA.",
+          "limits": "Pilote d’une enseignante à l’automne 2026, sans données d’évaluation ni groupe témoin ; l’autrice indique ne disposer d’aucune mesure validée de la participation. Tribune qui n’engage pas AACSB.",
+          "sources": [
+            {
+              "name": "Redesign the Assignment, Build the Tool",
+              "publisher": "AACSB Insights",
+              "date": "30 novembre 2026",
+              "url": "https://www.aacsb.edu/insights/articles/2026/11/redesign-the-assignment-build-the-tool",
+              "type": "Tribune"
+            }
+          ]
+        },
+        {
+          "id": "s50-skema-onet-alternance",
+          "axis": "recherche",
+          "actor": "SKEMA Business School / Onet",
+          "label": "Comparer",
+          "status": "Partenariat annoncé : aucun volume d’embauches",
+          "timing": "week",
+          "publicationDate": "2026-12-03",
+          "dateLabel": "Annonce du 3 décembre 2026",
+          "title": "SKEMA ajoute Onet à ses entreprises partenaires pour les stages et l’alternance",
+          "fact": "Le 3 décembre 2026, SKEMA annonce un partenariat avec Onet, officialisé sur son campus de Sophia Antipolis. Le groupe, qui compte plus de 77 000 collaborateurs, intègre SKEMA à ses écoles cibles pour recruter des stagiaires et surtout des alternants en logistique, finance, exploitation et commerce. Le partenariat prévoit aussi des échanges avec les professionnels et un partage d’expertise.",
+          "verdict": "Après son guide pour les employeurs (S48), SKEMA documente le versant entreprise de l’alternance par des partenariats nommés et des domaines précis. Il s’agit d’intentions, sans volume d’embauches.",
+          "implication": "Pour TBS Education, sur les fiches de partenaires entreprises, indiquer ce que le partenaire apporte, à quels programmes et sous quelles formes (stages, alternance, interventions).",
+          "limits": "Aucun volume de postes, calendrier ni résultat d’insertion publié. Communication de l’école.",
+          "sources": [
+            {
+              "name": "Stages, alternances, expertise : SKEMA noue un nouveau partenariat avec Onet",
+              "publisher": "SKEMA Business School",
+              "date": "3 décembre 2026",
+              "url": "https://www.skema.edu/fr/news/stages-alternances-expertise-skema-noue-nouveau-partenariat-onet",
+              "type": "Source primaire"
+            }
+          ]
+        },
+        {
+          "id": "s50-amnesty-message-vocal",
+          "axis": "horschamp",
+          "actor": "Amnesty International / agence Cossette",
+          "label": "Explorer",
+          "status": "Campagne en cours",
+          "timing": "week",
+          "publicationDate": "2026-12-03",
+          "dateLabel": "Lancement le 30 novembre 2026 · article du 3 décembre",
+          "title": "Amnesty International transforme un message vocal en lettre de soutien",
+          "fact": "Le 3 décembre 2026, J’ai un pote dans la com présente « Écrire, ça libère », édition des 25 ans du Marathon d’écriture d’Amnesty International, conçue avec l’agence Cossette et lancée le 30 novembre : les participants enregistrent un message vocal sur une plateforme interactive, transformé en lettre de soutien transmise aux autorités concernées, plutôt que de rédiger eux-mêmes une lettre.",
+          "verdict": "La campagne garde sa finalité, la lettre, mais change la manière d’y contribuer pour lever un frein : écrire. L’intention de simplifier ne prouve pas une meilleure participation.",
+          "implication": "Pour TBS Education, pour un recueil de témoignages volontaires (diplômés, étudiants), tester une contribution vocale transcrite, avec relecture et accord explicite avant toute utilisation.",
+          "limits": "Inspiration hors ESR ; section nationale non précisée, aucun chiffre de participation à cette édition. Aucune performance n’est transposée.",
+          "sources": [
+            {
+              "name": "Amnesty International et Cossette font passer le Marathon d’écriture au message vocal",
+              "publisher": "J’ai un pote dans la com",
+              "date": "3 décembre 2026",
+              "url": "https://jai-un-pote-dans-la.com/amnesty-international-cossette-marathon-ecriture-messages-vocaux/",
+              "type": "Presse communication"
+            }
+          ]
+        }
+      ]
     }
   ],
   "editorialPolicy": {
